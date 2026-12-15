@@ -1,0 +1,1415 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "sek1-buchvorstellung",
+    "title": "Buchvorstellung",
+    "subtitle": "Sek I · Klasse 5–7 · 4–6 Min.",
+    "level": "sek1",
+    "scaleMode": 3,
+    "addressForm": "du",
+    "isPeerMode": false,
+    "groupMode": false,
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Vortrag",
+        "minSec": 240,
+        "maxSec": 360
+      }
+    ],
+    "criteria": [
+      {
+        "id": "autor-figuren",
+        "category": "Inhalt & Leseauswahl",
+        "label": "Autor, Titel & Hauptfiguren klar vorgestellt",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Stelle beim nächsten Mal zuerst Titel, Autor und Hauptfiguren übersichtlich vor, bevor du zur Handlung kommst.",
+            "1": "Nenne zu Beginn noch genauer, wer die Hauptfigur ist und worum es im Grundkonflikt geht.",
+            "2": "Du hast Buchtitel, Autor und die wichtigsten Figuren klar und vollständig genannt.",
+            "3": "Du hast Titel, Autor und Hauptfiguren sofort verständlich und neugierig machend eingeführt."
+          },
+          "sie": {
+            "0": "Stellen Sie zunächst Titel, Autor und Hauptfiguren übersichtlich vor, bevor Sie zur Handlung kommen.",
+            "1": "Nennen Sie zu Beginn noch genauer, wer die Hauptfigur ist und worum es im Grundkonflikt geht.",
+            "2": "Sie haben Buchtitel, Autor und die wichtigsten Figuren klar und vollständig genannt.",
+            "3": "Sie haben Titel, Autor und Hauptfiguren sofort verständlich und ansprechend eingeführt."
+          }
+        },
+        "description": "Buchtitel, Autorin/Autor, Textsorte und die wichtigsten Figuren werden zu Beginn klar benannt (KLP Deutsch Sek I)."
+      },
+      {
+        "id": "inhaltsangabe-ohne-spoiler",
+        "category": "Inhalt & Leseauswahl",
+        "label": "Knappe Inhaltsangabe ohne Spoiler",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Übe vorab, die Geschichte in 4–5 Sätzen im Präsens zusammenzufassen, ohne den Schluss zu verraten.",
+            "1": "Kürze kleine Nebenhandlungen beim Nacherzählen, damit der rote Faden noch deutlicher bleibt.",
+            "2": "Du hast die Handlung knapp zusammengefasst, ohne das Ende vorwegzunehmen.",
+            "3": "Deine Inhaltsangabe hat den Kernkonflikt auf den Punkt gebracht und die Spannung für das Ende erhalten."
+          },
+          "sie": {
+            "0": "Fassen Sie die Geschichte vorab in wenigen Sätzen im Präsens zusammen, ohne den Schluss zu verraten.",
+            "1": "Kürzen Sie Nebenhandlungen beim Nacherzählen, damit der rote Faden noch deutlicher bleibt.",
+            "2": "Sie haben die Handlung knapp zusammengefasst, ohne das Ende vorwegzunehmen.",
+            "3": "Ihre Inhaltsangabe hat den Kernkonflikt auf den Punkt gebracht und die Spannung für das Ende erhalten."
+          }
+        },
+        "description": "Die Ausgangssituation und der Kernkonflikt werden knapp im Präsens zusammengefasst, ohne das Ende zu verraten."
+      },
+      {
+        "id": "textstelle-vorlesen",
+        "category": "Inhalt & Leseauswahl",
+        "label": "Betontes & fehlerfreies Vorlesen einer Textstelle",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Markiere dir vorab schwierige Wörter und Atempausen im Buch und lies die kurze Stelle mehrmals laut vor.",
+            "1": "Lies die gewählte Stelle vor dem Vortrag zweimal laut zur Probe, damit Satzenden und Pausen noch sicherer sitzen.",
+            "2": "Du hast deine ausgewählte Textstelle flüssig, deutlich und passend betont vorgelesen.",
+            "3": "Du hast eine sehr passende Stelle gewählt und mit lebendiger Betonung und guten Pausen vorgelesen."
+          },
+          "sie": {
+            "0": "Markieren Sie vorab schwierige Wörter sowie Atempausen und üben Sie das laute Lesen der kurzen Stelle gezielt.",
+            "1": "Lesen Sie die gewählte Stelle vor dem Vortrag laut zur Probe, damit Satzenden und Pausen noch sicherer sitzen.",
+            "2": "Sie haben Ihre ausgewählte Textstelle flüssig, deutlich und passend betont vorgelesen.",
+            "3": "Sie haben eine passende Stelle gewählt und mit lebendiger Betonung sowie klaren Pausen vorgelesen."
+          }
+        },
+        "description": "Eine passende Textstelle wird flüssig, sinnbetont und mit deutlichen Satzpausen vorgelesen."
+      },
+      {
+        "id": "leseempfehlung",
+        "category": "Inhalt & Leseauswahl",
+        "label": "Begründete Leseempfehlung",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Formuliere für den Schluss einen klaren Tipp: Wem empfiehlst du das Buch und warum genau?",
+            "1": "Begründe dein Urteil am Schluss noch mit ein bis zwei konkreten Merkmalen (z. B. Spannung, Schreibstil, Figuren).",
+            "2": "Du hast deine eigene Meinung zum Buch mit konkreten Gründen nachvollziehbar erklärt.",
+            "3": "Deine Leseempfehlung hat genau erklärt, warum und für wen sich dieses Buch lohnt."
+          },
+          "sie": {
+            "0": "Formulieren Sie für den Schluss eine klare Empfehlung mit Begründung und Zielgruppe.",
+            "1": "Begründen Sie Ihr Urteil am Schluss noch mit konkreten Merkmalen (z. B. Spannung, Schreibstil, Figuren).",
+            "2": "Sie haben Ihre eigene Einschätzung zum Buch mit konkreten Gründen nachvollziehbar belegt.",
+            "3": "Ihre Leseempfehlung hat präzise begründet, warum und für welche Zielgruppe sich dieses Buch lohnt."
+          }
+        },
+        "description": "Ein eigenes Urteil wird anhand konkreter Merkmale (z. B. Spannung, Figuren, Thema) für eine Zielgruppe begründet."
+      },
+      {
+        "id": "freies-sprechen",
+        "category": "Vortrag & Präsenz",
+        "label": "Freies Sprechen",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Erstelle dir 4–5 kleine Karten mit einzelnen Stichworten und übe damit einmal laut vor dem Spiegel.",
+            "1": "Schreibe auf deine Karten nur Stichworte statt ganzer Sätze, dann löst du dich noch leichter vom Blatt.",
+            "2": "Du hast weitgehend frei in eigenen Worten gesprochen und dich nur selten auf Notizen gestützt.",
+            "3": "Du hast durchgehend frei gesprochen und deine Notizen nur als kurzen Sicherheitsblick genutzt."
+          },
+          "sie": {
+            "0": "Arbeiten Sie mit wenigen Stichwortkarten statt eines ausformulierten Textes, um nicht abzulesen.",
+            "1": "Notieren Sie auf Ihren Karten nur knappe Stichworte statt ganzer Sätze, um noch freier zu sprechen.",
+            "2": "Sie haben weitgehend frei in eigenen Worten gesprochen und sich nur selten auf Notizen gestützt.",
+            "3": "Sie haben durchgehend frei gesprochen und Ihre Notizen souverän nur zur Orientierung genutzt."
+          }
+        },
+        "description": "Stichwortkarten dienen nur als Gedächtnisstütze; der Vortrag wird überwiegend frei in eigenen Sätzen formuliert."
+      },
+      {
+        "id": "stimme-blickkontakt",
+        "category": "Vortrag & Präsenz",
+        "label": "Stimme, Lautstärke & Blickkontakt",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Suche dir beim Sprechen zwei feste Punkte im Raum auf Augenhöhe und sprich bewusst etwas langsamer und lauter.",
+            "1": "Sprich in den hinteren Bereich des Raumes noch etwas lauter und schaue nach jedem Gedanken kurz auf.",
+            "2": "Du warst gut verständlich und hast regelmäßig Blickkontakt zu deinen Zuhörerinnen und Zuhörern gehalten.",
+            "3": "Mit deiner klaren Stimme und dem offenen Blickkontakt in die Klasse hast du alle gut mitgenommen."
+          },
+          "sie": {
+            "0": "Halten Sie beim Sprechen bewusst Blickkontakt in den Raum und sprechen Sie etwas langsamer und kräftiger.",
+            "1": "Sprechen Sie in den hinteren Teil des Raumes noch etwas deutlicher und blicken Sie nach jedem Abschnitt auf.",
+            "2": "Sie waren gut verständlich und haben regelmäßig Blickkontakt zum Publikum gehalten.",
+            "3": "Mit Ihrer klaren Stimme und dem offenen Blickkontakt haben Sie die Zuhörenden sehr gut erreicht."
+          }
+        },
+        "description": "Deutliche Lautstärke bis in die hinteren Reihen sowie regelmäßiger Blickkontakt zur Lerngruppe."
+      },
+      {
+        "id": "plakat-medium",
+        "category": "Medien & Zeit",
+        "label": "Plakat / Buchmedium sinnvoll eingesetzt",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Bereite ein übersichtliches Plakat oder Buchcover mit großer Schrift vor und beziehe es aktiv in deinen Vortrag ein.",
+            "1": "Zeige genau im passenden Moment auf wichtige Bilder oder Überschriften und halte die Schrift noch etwas größer.",
+            "2": "Du hast dein Plakat oder Buch passend gezeigt und sauber gestaltet.",
+            "3": "Dein Plakat bzw. das Buch hat deinen Vortrag anschaulich unterstützt und war auch von hinten gut erkennbar."
+          },
+          "sie": {
+            "0": "Bereiten Sie ein übersichtliches Medium mit gut lesbarer Schrift vor und binden Sie es aktiv in den Vortrag ein.",
+            "1": "Verweisen Sie gezielt im passenden Moment auf zentrale Elemente und wählen Sie eine noch größere Schrift.",
+            "2": "Sie haben Ihr Plakat oder Medium passend eingebunden und sauber gestaltet.",
+            "3": "Ihr Plakat bzw. das Buch hat den Vortrag anschaulich unterstützt und war auch aus der Ferne gut erkennbar."
+          }
+        },
+        "description": "Das Buchcover oder ein übersichtliches Plakat wird gezielt im passenden Moment in den Vortrag einbezogen."
+      },
+      {
+        "id": "zeitmanagement",
+        "category": "Medien & Zeit",
+        "label": "Zeitmanagement (4–6 Min.)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Plane die Dauer deiner einzelnen Teile vorab mit der Stoppuhr, damit der Vortrag nicht zu kurz oder deutlich zu lang wird.",
+            "1": "Stoppe beim nächsten Üben einmal die Zeit mit, damit dein Vortrag noch genauer in den 4–6-Minuten-Rahmen passt.",
+            "2": "Du hast die Zielzeit von 4–6 Minuten sehr gut getroffen und alle Teile passend gewichtet.",
+            "3": "Du bist exakt im vorgegebenen Zeitkorridor von 4–6 Minuten geblieben."
+          },
+          "sie": {
+            "0": "Planen Sie die Zeitanteile der einzelnen Abschnitte vorab mit einer Stoppuhr.",
+            "1": "Messen Sie bei der Generalprobe die Zeit mit, um den Rahmen von 4–6 Minuten noch genauer zu treffen.",
+            "2": "Sie haben die Zielzeit von 4–6 Minuten gut getroffen und die Teile stimmig gewichtet.",
+            "3": "Sie haben den vorgegebenen Zeitkorridor von 4–6 Minuten exakt eingehalten."
+          }
+        },
+        "description": "Die Redezeit bleibt im vorgegebenen Korridor von 4–6 Minuten mit stimmiger Gewichtung der Teile."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sek1-kurzreferat",
+    "title": "Kurzreferat / Plakatvortrag",
+    "subtitle": "Sek I · Klasse 5–8 · 5–8 Min.",
+    "level": "sek1",
+    "scaleMode": 3,
+    "addressForm": "du",
+    "isPeerMode": false,
+    "groupMode": false,
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Vortrag",
+        "minSec": 300,
+        "maxSec": 480
+      }
+    ],
+    "criteria": [
+      {
+        "id": "vorbereitung-start",
+        "category": "Aufbau & Vorbereitung",
+        "label": "Vorbereitung & sofortiger Start",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Organisiere Material, Plakat und Stichwortkarten bereits vor Stundenbeginn, damit der Start reibungslos gelingt.",
+            "1": "Hänge dein Plakat vorab vollständig auf und lege dir Karten sowie Zeigestab bereit, bevor du beginnst.",
+            "2": "Du warst gut vorbereitet und hast zügig in dein Referat gestartet.",
+            "3": "Du warst sofort startklar, alle Materialien hingen geordnet und du konntest ohne Verzögerung beginnen."
+          },
+          "sie": {
+            "0": "Organisieren Sie Materialien und Stichwortkarten bereits vorab, um geordnet zu starten.",
+            "1": "Bereiten Sie Plakat und Notizen vor dem Aufruf vollständig vor, damit kein Leerlauf entsteht.",
+            "2": "Sie waren gut vorbereitet und haben zügig mit dem Referat begonnen.",
+            "3": "Sie waren sofort startklar, alle Materialien waren geordnet und der Einstieg erfolgte ohne Verzögerung."
+          }
+        },
+        "description": "Material, Plakat und Stichwortkarten liegen vorab bereit; der Vortrag startet zügig und ohne Leerlauf (KLP Sek I)."
+      },
+      {
+        "id": "einstieg-gliederung",
+        "category": "Aufbau & Vorbereitung",
+        "label": "Einstieg & klare Gliederung",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Beginne mit einer klaren Leitfrage oder einem Bild und stelle anschließend deine Gliederung vor.",
+            "1": "Nenne nach dem Einstieg kurz deine 3–4 Hauptpunkte, damit die Klasse weiß, was als Nächstes kommt.",
+            "2": "Du hast einen verständlichen Einstieg gewählt und deine Unterpunkte klar angekündigt.",
+            "3": "Dein Einstieg hat sofort Neugier geweckt und die klare Gliederung hat durch den gesamten Vortrag geführt."
+          },
+          "sie": {
+            "0": "Beginnen Sie mit einer klaren Leitfrage und stellen Sie anschließend den Aufbau des Vortrags vor.",
+            "1": "Kündigen Sie nach dem Einstieg Ihre zentralen Gliederungspunkte noch expliziter an.",
+            "2": "Sie haben einen verständlichen Einstieg gewählt und Ihre Gliederungspunkte klar benannt.",
+            "3": "Ihr Einstieg hat Interesse geweckt und die klare Gliederung bot durchgehend Orientierung."
+          }
+        },
+        "description": "Ein motivierender Einstieg (z. B. Frage, Bild) führt zum Thema hin; die Hauptpunkte werden transparent angekündigt."
+      },
+      {
+        "id": "sachliche-richtigkeit",
+        "category": "Fachlicher Inhalt",
+        "label": "Sachliche Richtigkeit & Kernpunkte",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Sichere zuerst die grundlegenden Fakten mithilfe von Schulbuch oder geprüften Sachquellen, bevor du das Plakat gestaltest.",
+            "1": "Prüfe vor dem Vortrag einzelne Fachdetails noch einmal anhand verlässlicher Quellen und streiche Unwesentliches.",
+            "2": "Deine fachlichen Informationen waren richtig und deckten die wesentlichen Kernpunkte des Themas ab.",
+            "3": "Alle Fakten waren rundum korrekt, treffend ausgewählt und logisch auf den Punkt gebracht."
+          },
+          "sie": {
+            "0": "Sichern Sie zunächst die fachlichen Grundlagen mithilfe seriöser Sachquellen, bevor Sie die Präsentation ausarbeiten.",
+            "1": "Überprüfen Sie einzelne Fachdetails anhand verlässlicher Quellen und fokussieren Sie stärker auf die Kernpunkte.",
+            "2": "Ihre fachlichen Informationen waren korrekt und deckten die wesentlichen Kernpunkte ab.",
+            "3": "Alle fachlichen Angaben waren präzise, treffend ausgewählt und schlüssig strukturiert."
+          }
+        },
+        "description": "Zentrale Fakten und Zusammenhänge des Themas sind fachlich korrekt, wesentlich ausgewählt und sachlich dargestellt."
+      },
+      {
+        "id": "verstaendlichkeit-begriffe",
+        "category": "Fachlicher Inhalt",
+        "label": "Verständlichkeit & Erklärung neuer Begriffe",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Unterstreiche dir drei neue Fachbegriffe im Text und erkläre jeden Begriff in einem kurzen, einfachen Satz.",
+            "1": "Halte bei neuen Fachwörtern kurz inne und gib ein einfaches Alltagsbeispiel zur Erklärung dazu.",
+            "2": "Dein Vortrag war verständlich formuliert und neue Wörter hast du sinnvoll erläutert.",
+            "3": "Du hast schwierige Begriffe anschaulich mit Beispielen erklärt, sodass alle sofort folgen konnten."
+          },
+          "sie": {
+            "0": "Wählen Sie zentrale Fachbegriffe bewusst aus und erklären Sie diese jeweils in einem klaren Satz.",
+            "1": "Erläutern Sie neue Fachbegriffe noch gezielter durch ein kurzes, anschauliches Beispiel.",
+            "2": "Ihr Vortrag war verständlich aufgebaut und neue Begriffe wurden nachvollziehbar erläutert.",
+            "3": "Sie haben anspruchsvolle Begriffe sehr anschaulich und mit treffenden Beispielen erklärt."
+          }
+        },
+        "description": "Neue oder schwierige Begriffe werden beim ersten Vorkommen anschaulich erklärt und durch Beispiele gestützt."
+      },
+      {
+        "id": "freies-sprechen",
+        "category": "Vortrag & Körpersprache",
+        "label": "Freies Sprechen",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Verzichte auf ausformulierte Zettel und übe den Vortrag zweimal nur mithilfe des Plakats als Leitfaden.",
+            "1": "Reduziere den Text auf deinen Karten auf reine Schlüsselwörter, damit du noch weniger abliest.",
+            "2": "Du hast größtenteils frei gesprochen und dich nur bei Zahlen oder Begriffen an den Karten orientiert.",
+            "3": "Du hast souverän frei gesprochen und deinen Satzbau lebendig an deine Stichworte angepasst."
+          },
+          "sie": {
+            "0": "Arbeiten Sie mit knappen Stichwortkarten statt ausformulierter Sätze, um freies Sprechen zu ermöglichen.",
+            "1": "Kürzen Sie Ihre Notizen auf einzelne Schlüsselwörter, um sich noch freier vom Text zu lösen.",
+            "2": "Sie haben weitgehend frei gesprochen und Ihre Notizen lediglich punktuell zur Orientierung genutzt.",
+            "3": "Sie haben durchweg frei gesprochen und Ihre Ausführungen flexibel und sicher formuliert."
+          }
+        },
+        "description": "Stichwortnotizen ersetzen ausformulierte Texte; der Vortrag erfolgt weitgehend frei und adressatengerecht."
+      },
+      {
+        "id": "stimme-koerpersprache",
+        "category": "Vortrag & Körpersprache",
+        "label": "Stimme, Tempo & Körpersprache",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Stelle dich seitlich neben das Plakat, sprich langsamer und richte deinen Blick fest auf die Zuhörenden.",
+            "1": "Mache nach wichtigen Aussagen eine kurze Sprechpause und drehe dich beim Zeigen auf das Plakat nicht komplett weg.",
+            "2": "Du hast in einem guten Tempo gesprochen, deutlich artikuliert und zum Publikum gewandt gestanden.",
+            "3": "Dein ruhiges Tempo, deine deutliche Aussprache und deine offene Haltung haben sehr sicher gewirkt."
+          },
+          "sie": {
+            "0": "Positionieren Sie sich seitlich neben dem Plakat, verlangsamen Sie das Tempo und halten Sie Blickkontakt.",
+            "1": "Setzen Sie nach Kernaussagen bewusste Pausen und bleiben Sie beim Verweis auf das Plakat dem Raum zugewandt.",
+            "2": "Sie haben in angemessenem Tempo deutlich gesprochen und eine zugewandte Körperhaltung gezeigt.",
+            "3": "Ihr ruhiges Sprechtempo, die deutliche Artikulation und die offene Präsenz haben sehr sicher gewirkt."
+          }
+        },
+        "description": "Angemessenes Sprechtempo, klare Artikulation sowie eine offene, dem Publikum zugewandte Körperhaltung."
+      },
+      {
+        "id": "plakatgestaltung",
+        "category": "Plakat & Quellen",
+        "label": "Plakatgestaltung & Raumaufteilung",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Teile das Plakat vor dem Beschriften mit Bleistift in klare Bereiche auf und schreibe nur knappe Stichworte groß auf.",
+            "1": "Lasse zwischen den Textblöcken noch mehr Weißraum und ersetze lange Sätze auf dem Plakat durch Stichpunkte.",
+            "2": "Dein Plakat hatte eine übersichtliche Aufteilung, gut lesbare Überschriften und sinnvolle Visualisierungen.",
+            "3": "Dein Plakat war hervorragend strukturiert, kontrastreich, mit großer Schrift und passenden Bildern."
+          },
+          "sie": {
+            "0": "Gliedern Sie das Plakat vorab in klare Zonen und beschränken Sie sich auf große, knappe Stichworte.",
+            "1": "Nutzen Sie noch mehr freien Raum zwischen den Blöcken und reduzieren Sie Plakattexte auf kurze Stichpunkte.",
+            "2": "Ihr Plakat zeigte eine klare Raumaufteilung, gut lesbare Überschriften und passende Abbildungen.",
+            "3": "Ihr Plakat war hervorragend strukturiert, kontrastreich, groß beschriftet und bildlich gut unterstützt."
+          }
+        },
+        "description": "Klare Raumaufteilung mit großen Überschriften, wenig Fließtext, gutem Kontrast und passenden Abbildungen."
+      },
+      {
+        "id": "quellenliste",
+        "category": "Plakat & Quellen",
+        "label": "Einfache Quellenliste angegeben",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "extensionOnly": true,
+        "feedback": {
+          "du": {
+            "0": "Notiere dir schon beim Recherchieren Buchtitel und genaue Internetadressen für eine kleine Quellenliste.",
+            "1": "Schreibe bei Internetquellen nicht nur die Suchmaschine (z. B. Google), sondern den Namen der genauen Webseite auf.",
+            "2": "Du hast deine genutzten Informationsquellen am Plakat oder auf einer Karte ordentlich angegeben.",
+            "3": "Alle genutzten Bücher und Internetseiten waren vollständig, sauber und nachvollziehbar aufgeführt."
+          },
+          "sie": {
+            "0": "Dokumentieren Sie bereits während der Recherche alle verwendeten Buchtitel und genauen Webseiten.",
+            "1": "Geben Sie bei Onlinequellen stets die konkrete Zielseite bzw. Institution statt nur einer Suchmaschine an.",
+            "2": "Sie haben Ihre genutzten Informationsquellen geordnet und nachvollziehbar aufgeführt.",
+            "3": "Alle genutzten Print- und Onlinequellen waren vollständig und sauber nachvollziehbar angegeben."
+          }
+        },
+        "description": "Verwendete Bücher, Materialien und konkrete Internetseiten (nicht nur Suchmaschinen) werden geordnet aufgeführt."
+      },
+      {
+        "id": "zeitmanagement",
+        "category": "Plakat & Quellen",
+        "label": "Zeitmanagement (5–8 Min.)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Übe den Vortrag einmal komplett auf Zeit, damit du die Zielzeit von 5–8 Minuten zuverlässig einhältst.",
+            "1": "Prüfe bei der Probe mit der Stoppuhr, an welcher Stelle du etwas straffen oder noch ein Beispiel ergänzen kannst.",
+            "2": "Deine Vortragsdauer passte gut in das Zeitfenster von 5–8 Minuten.",
+            "3": "Du bist exakt im vorgegebenen Zeitkorridor von 5–8 Minuten gelandet."
+          },
+          "sie": {
+            "0": "Halten Sie eine Generalprobe mit Zeitmessung ab, um den vorgegebenen Zeitrahmen sicher einzuhalten.",
+            "1": "Überprüfen Sie bei der Probe die Teilzeiten, um den Zielkorridor von 5–8 Minuten noch genauer zu treffen.",
+            "2": "Ihre Vortragsdauer passte sehr gut in den Korridor von 5–8 Minuten.",
+            "3": "Sie haben das vorgegebene Zeitfenster von 5–8 Minuten exakt eingehalten."
+          }
+        },
+        "description": "Die Vortragsdauer liegt im vereinbarten Zeitfenster von 5–8 Minuten ohne abrupten Abbruch."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sek1-referat-medien",
+    "title": "Mediengestütztes Referat + Handout",
+    "subtitle": "Sek I · Klasse 8–10 · 8–12 Min.",
+    "level": "sek1",
+    "scaleMode": 3,
+    "addressForm": "du",
+    "isPeerMode": false,
+    "groupMode": false,
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Vortrag",
+        "minSec": 480,
+        "maxSec": 720
+      }
+    ],
+    "criteria": [
+      {
+        "id": "einstieg-gliederung",
+        "category": "Struktur & Gedankengang",
+        "label": "Einstieg & transparente Gliederung",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Stelle dem Publikum zu Beginn klar die Leitfrage und die geplanten Kapitel deines Referats vor.",
+            "1": "Formuliere eine konkrete Leitfrage für den Einstieg, an der sich deine Gliederungspunkte direkt ausrichten.",
+            "2": "Du hast gelungen in das Thema eingeführt und deinen Aufbau klar vorgestellt.",
+            "3": "Dein Einstieg hat das Thema sofort relevant gemacht und die Gliederung bot perfekte Orientierung."
+          },
+          "sie": {
+            "0": "Stellen Sie zu Beginn Leitfrage und Gliederung klar vor, um Orientierung zu schaffen.",
+            "1": "Verknüpfen Sie den Einstieg noch stärker über eine Leitfrage mit den einzelnen Gliederungspunkten.",
+            "2": "Sie haben gelungen in das Thema eingeführt und den Aufbau nachvollziehbar vorgestellt.",
+            "3": "Ihr Einstieg hat das Thema unmittelbar relevant gemacht und die Gliederung bot klare Orientierung."
+          }
+        },
+        "description": "Eine klare Leitfrage eröffnet das Thema; die Gliederung gibt dem Plenum von Beginn an Orientierung (KLP Sek I)."
+      },
+      {
+        "id": "roter-faden-fazit",
+        "category": "Struktur & Gedankengang",
+        "label": "Roter Faden & schlüssiges Fazit",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Plane ein eigenes Schlussfazit ein, das die wichtigsten 2–3 Erkenntnisse deines Vortrags direkt auf die Leitfrage zurückbezieht.",
+            "1": "Verbinde die Kapitel noch stärker mit kurzen Überleitungssätzen und fasse am Ende die Hauptantwort explizit zusammen.",
+            "2": "Der rote Faden war gut erkennbar und am Ende stand ein passendes Fazit.",
+            "3": "Die Übergänge waren nahtlos und dein Fazit hat die Ausgangsfrage präzise und überzeugend beantwortet."
+          },
+          "sie": {
+            "0": "Schließen Sie das Referat mit einem klaren Fazit ab, das die Ausgangsfrage direkt beantwortet.",
+            "1": "Stärken Sie die Überleitungen zwischen den Abschnitten und bündeln Sie die Erkenntnisse im Fazit noch deutlicher.",
+            "2": "Der rote Faden war gut erkennbar und schloss mit einem stimmigen Fazit ab.",
+            "3": "Die Übergänge wirkten nahtlos und das Fazit hat die Leitfrage präzise beantwortet."
+          }
+        },
+        "description": "Sinnvolle Überleitungen verbinden die Kapitel und führen zu einem Fazit, das die Leitfrage beantwortet."
+      },
+      {
+        "id": "sachliche-richtigkeit-recherche",
+        "category": "Fachlicher Inhalt",
+        "label": "Sachliche Richtigkeit & Recherche über Schulbuch hinaus",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Vertiefe deine Recherche mithilfe von mindestens zwei seriösen Fach- oder Lexikonquellen über das Schulbuch hinaus und prüfe alle Fakten.",
+            "1": "Belege zentrale Aussagen noch stärker mit konkreten Zahlen, Fakten oder einer zweiten unabhängigen Quelle.",
+            "2": "Du hast fachlich korrekt gearbeitet und eigene weiterführende Recherche-Ergebnisse sinnvoll eingebunden.",
+            "3": "Deine Recherche ging deutlich über das Schulbuch hinaus; alle Zusammenhänge waren differenziert und fachlich einwandfrei."
+          },
+          "sie": {
+            "0": "Vertiefen Sie Ihre Recherche über Basismaterialien hinaus anhand geprüfter Fachquellen und sichern Sie alle Fakten ab.",
+            "1": "Belegen Sie zentrale Aussagen noch gezielter durch konkrete Daten oder zusätzliche unabhängige Fachquellen.",
+            "2": "Sie haben fachlich korrekt gearbeitet und weiterführende Recherche-Ergebnisse sinnvoll eingebunden.",
+            "3": "Ihre Recherche ging deutlich über Basismaterialien hinaus; alle Zusammenhänge waren differenziert und fachlich einwandfrei."
+          }
+        },
+        "description": "Eigenständige Recherche über Basismaterialien hinaus; fachliche Aussagen sind präzise und belegt."
+      },
+      {
+        "id": "verstaendlichkeit-fachbegriffe",
+        "category": "Fachlicher Inhalt",
+        "label": "Verständlichkeit & präzise Fachbegriffe",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Vermeide abgeschriebene Lexikonsätze; formuliere Zusammenhänge in eigenen, klaren Sätzen und definiere Fachbegriffe knapp.",
+            "1": "Erkläre eingeführte Fachwörter direkt beim ersten Vorkommen kurz, statt sie einfach vorauszusetzen.",
+            "2": "Deine Erklärungen waren gut verständlich und zentrale Fachbegriffe wurden korrekt verwendet.",
+            "3": "Du hast komplexe Sachverhalte klar heruntergebrochen und Fachbegriffe sicher sowie verständlich eingesetzt."
+          },
+          "sie": {
+            "0": "Formulieren Sie komplexe Zusammenhänge in eigenen, klaren Sätzen und erläutern Sie zentrale Fachwörter.",
+            "1": "Definieren Sie eingeführte Fachbegriffe jeweils direkt beim ersten Auftreten knapp und anschaulich.",
+            "2": "Ihre Erklärungen waren gut nachvollziehbar und zentrale Fachbegriffe wurden korrekt genutzt.",
+            "3": "Sie haben komplexe Sachverhalte präzise aufbereitet und Fachbegriffe zugleich sicher und verständlich vermittelt."
+          }
+        },
+        "description": "Fachbegriffe werden korrekt verwendet, verständlich eingeordnet und nicht bloß unreflektiert abgelesen."
+      },
+      {
+        "id": "freies-sprechen",
+        "category": "Präsentation & Kommunikation",
+        "label": "Freies Sprechen",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Formuliere keine ganzen Textblöcke auf deinen Notizen; übe mit reinen Stichworten, um vom Blatt wegzukommen.",
+            "1": "Verwende die Folienstichworte als roten Faden statt langer Sprechnotizen, um noch freier vorzutragen.",
+            "2": "Du hast überwiegend frei gesprochen und deine Moderationskarten dezent als Gedächtnisstütze verwendet.",
+            "3": "Du hast vollständig frei und flüssig vorgetragen und das Medium wie selbstverständlich in dein Sprechen eingebaut."
+          },
+          "sie": {
+            "0": "Reduzieren Sie Ihre Notizen auf knappe Stichworte, um sich sicher vom Text zu lösen.",
+            "1": "Nutzen Sie die Folienstruktur stärker als Sprechleitfaden statt ausführlicher Notizen.",
+            "2": "Sie haben überwiegend frei gesprochen und Ihre Karten gezielt als dezente Gedächtnisstütze eingesetzt.",
+            "3": "Sie haben vollständig frei und flüssig vorgetragen und die Visualisierung organisch in den Vortrag integriert."
+          }
+        },
+        "description": "Sicheres, flüssiges und freies Sprechen mithilfe knapper Stichwortkarten im natürlichen Redefluss."
+      },
+      {
+        "id": "stimme-koerpersprache",
+        "category": "Präsentation & Kommunikation",
+        "label": "Stimme, Blickkontakt & Körpersprache",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Sprich deutlicher in den Raum, baue bewusste Pausen ein und richte deinen Körper zur Lerngruppe statt zur Leinwand aus.",
+            "1": "Schaue beim Erklären der Folien nicht dauerhaft auf die Projektion, sondern wende dich immer wieder aktiv zur Klasse.",
+            "2": "Du hast klar gesprochen, das Tempo gehalten und den Kontakt zum Publikum gewahrt.",
+            "3": "Dein souveräner Blickkontakt, klare Betonungen und ruhige Gestik haben den Vortrag sehr professionell wirken lassen."
+          },
+          "sie": {
+            "0": "Sprechen Sie deutlicher in den Raum, setzen Sie Pausen und richten Sie Ihre Körperhaltung zum Publikum aus.",
+            "1": "Wenden Sie sich beim Erläutern der Folien konsequenter zum Publikum statt zur Projektion.",
+            "2": "Sie haben klar gesprochen, ein angenehmes Tempo gehalten und Kontakt zum Publikum gepflegt.",
+            "3": "Ihr souveräner Blickkontakt, gezielte Betonungen und ruhige Gestik sorgten für hohe Präsenz."
+          }
+        },
+        "description": "Modulation, bewusste Sprechpausen und Blickkontakt zur Klasse (kein dauerhaftes Drehen zur Projektion)."
+      },
+      {
+        "id": "foliengestaltung",
+        "category": "Medien & Handout",
+        "label": "Folien (max. 8 Zeilen, keine ablenkenden Effekte, Bildquellen)",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Entschlacke die Folien deutlich: nur knappe Stichpunkte, hohe Schriftgröße, keine Spielerei-Animationen und immer Bildquellen angeben.",
+            "1": "Kürze textlastige Folien auf max. 6–8 kurze Zeilen und ergänze bei allen Abbildungen direkt die Bildquelle.",
+            "2": "Deine Folien waren übersichtlich, gut lesbar und enthielten nachvollziehbare Bildquellen.",
+            "3": "Deine Folien waren vorbildlich reduziert, visuell stark, ruhig gestaltet und mit sauberen Bildquellen versehen."
+          },
+          "sie": {
+            "0": "Reduzieren Sie die Textmenge pro Folie deutlich, verzichten Sie auf ablenkende Effekte und ergänzen Sie Bildquellen.",
+            "1": "Kürzen Sie textreichere Folien konsequent auf maximal 6–8 Zeilen und ergänzen Sie fehlende Bildquellen.",
+            "2": "Ihre Folien waren übersichtlich, gut lesbar und wiesen korrekte Bildquellen aus.",
+            "3": "Ihre Folien waren vorbildlich reduziert, visuell aussagekräftig, ruhig und mit sauberen Bildquellen versehen."
+          }
+        },
+        "description": "Übersichtliche Folien (max. 6–8 Zeilen, große Schrift), keine ablenkenden Effekte und Bildquellen bei jeder Grafik."
+      },
+      {
+        "id": "handout",
+        "category": "Medien & Handout",
+        "label": "Handout (max. 1 DIN-A4-Seite, übersichtlich, fehlerfrei)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "extensionOnly": true,
+        "feedback": {
+          "du": {
+            "0": "Komprimiere das Handout auf maximal eine übersichtliche DIN-A4-Seite mit Gliederung, Kernfakten und Quellenangaben.",
+            "1": "Lies das Handout vor dem Druck noch einmal auf Rechtschreibfehler gegen und lockere es mit Zwischenüberschriften auf.",
+            "2": "Dein Handout umfasst genau eine DIN-A4-Seite, ist sauber strukturiert und enthält alle Kernaussagen.",
+            "3": "Dein einseitiges Handout ist sprachlich fehlerfrei, klar gegliedert und eignet sich hervorragend als Lernblatt."
+          },
+          "sie": {
+            "0": "Begrenzen Sie das Handout auf eine übersichtlich gestaltete DIN-A4-Seite mit Kernpunkten und Quellen.",
+            "1": "Prüfen Sie das Handout vor der Ausgabe auf Rechtschreibung sowie einheitliche Formatierung und stärkere Strukturierung.",
+            "2": "Ihr Handout bleibt im Umfang einer DIN-A4-Seite, ist übersichtlich und bündelt die Kernaussagen.",
+            "3": "Ihr einseitiges Handout ist fehlerfrei, klar strukturiert und hervorragend als Ergebnissicherung geeignet."
+          }
+        },
+        "description": "Auf maximal eine DIN-A4-Seite verdichtet, übersichtlich gegliedert, sprachlich fehlerfrei und zur Sicherung geeignet."
+      },
+      {
+        "id": "rueckfragen",
+        "category": "Präsentation & Kommunikation",
+        "label": "Souveräner Umgang mit Rückfragen",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "extensionOnly": true,
+        "feedback": {
+          "du": {
+            "0": "Bereite dich auf 2–3 naheliegende Rückfragen vor und zeige offen, was du genau weißt und wo eine Grenze liegt.",
+            "1": "Lasse Nachfragen kurz auf dich wirken und antworte dann ruhig und gezielt auf die eigentliche Frage.",
+            "2": "Du konntest Rückfragen aus dem Publikum sicher und sachlich beantworten.",
+            "3": "Du hast auf alle Nachfragen gelassen, fachlich präzise und verständnisvoll reagiert."
+          },
+          "sie": {
+            "0": "Antizipieren Sie typische Nachfragen bereits in der Vorbereitung, um sicher darauf eingehen zu können.",
+            "1": "Nehmen Sie sich nach einer Rückfrage kurz Zeit zum Sortieren und antworten Sie fokussiert auf den Kernpunkt.",
+            "2": "Sie konnten Rückfragen aus dem Publikum sicher und sachlich beantworten.",
+            "3": "Sie haben auf sämtliche Rückfragen souverän, fachlich präzise und dialogorientiert reagiert."
+          }
+        },
+        "description": "Nachfragen aus dem Kurs werden aufmerksam aufgenommen, sachlich geklärt oder ehrlich eingeordnet."
+      },
+      {
+        "id": "zeitmanagement",
+        "category": "Medien & Handout",
+        "label": "Zeitmanagement (8–12 Min.)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Plane für jedes Kapitel vorab ein Zeitbudget ein und teste den gesamten Vortrag einmal mit der Uhr.",
+            "1": "Achte darauf, Einleitung und Hauptteil zeitlich noch besser aufeinander abzustimmen, um nicht am Ende hetzen zu müssen.",
+            "2": "Deine Vortragsdauer lag sicher innerhalb der vorgegebenen 8–12 Minuten.",
+            "3": "Du hast den Zeitkorridor von 8–12 Minuten exakt eingehalten und alle Teile harmonisch gewichtet."
+          },
+          "sie": {
+            "0": "Legen Sie für jeden Abschnitt ein festes Zeitbudget fest und überprüfen Sie dieses in einer Probe.",
+            "1": "Stimmen Sie die Teilzeiten noch präziser aufeinander ab, damit das Fazit genügend Raum behält.",
+            "2": "Ihre Vortragsdauer bewegte sich sicher im Zielkorridor von 8–12 Minuten.",
+            "3": "Sie haben den Zeitkorridor von 8–12 Minuten punktgenau getroffen und alle Abschnitte stimmig gewichtet."
+          }
+        },
+        "description": "Die Gesamtdauer liegt im Korridor von 8–12 Minuten mit angemessenem Raum für Analyse und Fazit."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sek2-fachreferat",
+    "title": "Oberstufen-Fachreferat / GFS",
+    "subtitle": "Sek II · EF–Q2 · 12–15 Min.",
+    "level": "sek2",
+    "scaleMode": 4,
+    "addressForm": "du",
+    "isPeerMode": false,
+    "groupMode": false,
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Vortrag",
+        "minSec": 720,
+        "maxSec": 900
+      }
+    ],
+    "criteria": [
+      {
+        "id": "problem-leitfrage",
+        "category": "Struktur & Problemstellung",
+        "label": "Problemorientierter Einstieg & Leitfrage",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Entwickle für den Einstieg eine konkrete, kontroverse oder analytische Leitfrage, die dem gesamten Vortrag Richtung gibt.",
+            "1": "Spitze deine Leitfrage noch stärker als echte Beurteilungs- oder Erklärungsfrage zu, statt bloß ein Thema anzukündigen.",
+            "2": "Du hast einen problemorientierten Einstieg gewählt und eine klare Leitfrage für deinen Vortrag formuliert.",
+            "3": "Dein Einstieg hat die Relevanz des Themas sofort greifbar gemacht und mündete in eine präzise, analytische Leitfrage."
+          },
+          "sie": {
+            "0": "Formulieren Sie zu Beginn eine konkrete Problem- oder Leitfrage, an der sich die gesamte Argumentation ausrichtet.",
+            "1": "Schärfen Sie Ihre Leitfrage noch stärker als analytische oder wertende Fragestellung zu.",
+            "2": "Sie haben einen problemorientierten Einstieg gewählt und eine tragfähige Leitfrage formuliert.",
+            "3": "Ihr Einstieg hat die Problemrelevanz unmittelbar herausgearbeitet und mündete in eine präzise Leitfrage."
+          }
+        },
+        "description": "Ein problemorientierter Einstieg macht die Relevanz deutlich und mündet in eine präzise, analytische Leitfrage (KLP Sek II)."
+      },
+      {
+        "id": "stringenz-fazit",
+        "category": "Struktur & Problemstellung",
+        "label": "Stringenz, Überleitungen & zuspitzendes Fazit",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Strukturiere die Kapitel konsequent entlang der Leitfrage und schließe mit einer klaren, zugespitzten Synthese ab.",
+            "1": "Schärfe die Übergänge zwischen den Analyseschritten, damit jeweils deutlich wird, welchen Beitrag der nächste Abschnitt zur Leitfrage leistet.",
+            "2": "Dein Vortrag war stringent aufgebaut und endete mit einem klaren, auf die Leitfrage bezogenen Fazit.",
+            "3": "Der Argumentationsbogen war logisch zwingend, mit präzisen Überleitungen und einem pointierten Fazit zur Leitfrage."
+          },
+          "sie": {
+            "0": "Richten Sie die Gliederung konsequent auf die Leitfrage aus und schließen Sie mit einem zugespitzten Fazit.",
+            "1": "Machen Sie bei Übergängen jeweils explizit deutlich, welchen Beitrag der nächste Schritt zur Beantwortung der Leitfrage leistet.",
+            "2": "Ihr Vortrag war schlüssig strukturiert und schloss mit einem klaren, leitfragenbezogenen Fazit.",
+            "3": "Der Argumentationsgang war stringent aufgebaut, geprägt von klaren Überleitungen und einer pointierten Synthese."
+          }
+        },
+        "description": "Logisch zwingende Argumentationslinie mit expliziten Überleitungen und einer zugespitzten Synthese zur Leitfrage."
+      },
+      {
+        "id": "inhalt-tiefe",
+        "category": "Fachlicher Inhalt",
+        "label": "Fachliche Richtigkeit & Tiefe (AFB I/II)",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Sichere zunächst die fachlichen Grundlagen mithilfe verlässlicher Fachliteratur ab und überprüfe fehlerhafte Kernaussagen.",
+            "1": "Vertiefe die Erklärungszusammenhänge (AFB II) noch stärker, statt überwiegend bei beschreibenden Fakten (AFB I) zu bleiben.",
+            "2": "Du hast die fachlichen Grundlagen korrekt, fundiert und nachvollziehbar analysiert.",
+            "3": "Deine Ausführungen waren fachlich präzise, differenziert durchdrungen und überzeugend auf der Ebene AFB I/II gewichtet."
+          },
+          "sie": {
+            "0": "Sichern Sie zunächst die fachlichen Grundlagen anhand seriöser Fachliteratur ab und bereinigen Sie sachliche Mängel.",
+            "1": "Vertiefen Sie die analytischen Zusammenhänge (AFB II) noch stärker über die reine Reproduktion hinaus.",
+            "2": "Sie haben die fachlichen Grundlagen korrekt, fundiert und nachvollziehbar analysiert.",
+            "3": "Ihre Ausführungen waren fachlich hochpräzise, differenziert und auf dem Niveau von AFB I/II überzeugend gewichtet."
+          }
+        },
+        "description": "Fachlich präzise Darstellung und analytische Durchdringung relevanter Konzepte und Zusammenhänge (AFB I und II)."
+      },
+      {
+        "id": "fachsprache-urteil-afb3",
+        "category": "Fachlicher Inhalt",
+        "label": "Fachsprache & eigenständiges Urteil (AFB III)",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Ergänze eine eigene, anhand fachlicher Kriterien begründete Stellungnahme bzw. Problematisierung im Anforderungsbereich III.",
+            "1": "Mache die Kriterien deines abschließenden Urteils (AFB III) expliziter, sodass deine Bewertung über eine bloße Meinungsäußerung hinausgeht.",
+            "2": "Du hast fachsprachlich präzise argumentiert und eine nachvollziehbare eigene Bewertung entwickelt.",
+            "3": "Du hast durchgehend sichere Fachsprache genutzt und im AFB III ein differenziertes, kriteriengeleitetes Eigenurteil begründet."
+          },
+          "sie": {
+            "0": "Entwickeln Sie eine eigenständige, fachlich begründete Beurteilung im Anforderungsbereich III.",
+            "1": "Legen Sie die Maßstäbe Ihres abschließenden Urteils noch klarer offen, um den Transfer- und Urteilsbereich (AFB III) zu stärken.",
+            "2": "Sie haben fachsprachlich präzise argumentiert und eine nachvollziehbare eigene Bewertung formuliert.",
+            "3": "Sie haben durchgehend souveräne Fachsprache verwendet und ein kriteriengeleitetes, differenziertes Urteil (AFB III) begründet."
+          }
+        },
+        "description": "Durchgehende Verwendung präziser Fachterminologie sowie ein eigenständiges, kriteriengeleitetes Urteil (AFB III)."
+      },
+      {
+        "id": "freier-vortrag-register",
+        "category": "Vortrag & Rhetorik",
+        "label": "Souveräner freier Vortrag & Sprachregister",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Arbeite konsequent mit reduzierten Stichwortkarten und übe das sachlich-wissenschaftliche Formulieren im freien Sprechen.",
+            "1": "Vermeide umgangssprachliche Füllformeln und löse dich bei komplexeren Passagen noch weiter von ausformulierten Notizen.",
+            "2": "Du hast sicher und weitgehend frei in einem passenden, sachlich-präzisen Sprachregister gesprochen.",
+            "3": "Du hast völlig frei, präzise und in einem durchgehend angemessenen wissenschaftlichen Sprachregister vorgetragen."
+          },
+          "sie": {
+            "0": "Nutzen Sie knappe Stichwortkarten und trainieren Sie das freie Formulieren im angemessenen Fachregister.",
+            "1": "Glätten Sie vereinzelte umgangssprachliche Formulierungen und lösen Sie sich noch stärker von schriftlichen Vorlagen.",
+            "2": "Sie haben sicher und weitgehend frei in einem sachlich angemessenen Register gesprochen.",
+            "3": "Sie haben völlig frei, präzise und durchgehend in einem angemessenen wissenschaftspropädeutischen Sprachregister vorgetragen."
+          }
+        },
+        "description": "Völlig freier Vortrag in einem sachlich-wissenschaftspropädeutischen Sprachregister ohne Füllformeln."
+      },
+      {
+        "id": "rhetorik-praesenz",
+        "category": "Vortrag & Rhetorik",
+        "label": "Rhetorik, Modulation & Präsenz",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Reduziere dein Grundtempo, sprich klarer in den Raum und unterstütze Kernaussagen durch ruhige, offene Haltung.",
+            "1": "Variiere dein Sprechtempo gezielter und nutze bewusste Pausen vor zentralen Ergebnissen oder Thesen.",
+            "2": "Du hast mit klarer Artikulation, passender Betonung und sicherer Präsenz vorgetragen.",
+            "3": "Deine stimmliche Modulation, strategische Pausen und ruhige Körpersprache erzeugten hohe rhetorische Überzeugungskraft."
+          },
+          "sie": {
+            "0": "Drosseln Sie das Grundtempo, richten Sie die Stimme klar in den Raum und stabilisieren Sie Ihren Blickkontakt.",
+            "1": "Setzen Sie vor zentralen Thesen bewusstere Sprechpausen und modulieren Sie die Betonung noch gezielter.",
+            "2": "Sie haben mit deutlicher Artikulation, passender Betonung und ruhiger Präsenz vorgetragen.",
+            "3": "Ihre stimmliche Modulation, präzise gesetzte Pausen und sichere Präsenz entfalteten hohe Überzeugungskraft."
+          }
+        },
+        "description": "Gezielte stimmliche Betonung, strategische Pausen und souveräne körperliche Präsenz vor dem Kurs."
+      },
+      {
+        "id": "visualisierung-funktional",
+        "category": "Medien, Quellen & Handout",
+        "label": "Funktionale Visualisierung",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Reduziere die Textdichte auf den Folien massiv und wähle Visualisierungen gezielt danach aus, was sie beim Verstehen leisten.",
+            "1": "Ersetze reine Aufzählungsfolien stellenweise durch aussagekräftige Schaubilder, Diagramme oder Primärmaterialien.",
+            "2": "Du hast ein klares, reduziertes Folienkonzept genutzt und Grafiken sinnvoll in die Argumentation eingebunden.",
+            "3": "Deine Visualisierungen (Grafiken, Strukturdiagramme, reduzierte Folien) hatten echten Erkenntnisgewinn statt bloßer Dekoration."
+          },
+          "sie": {
+            "0": "Reduzieren Sie Textwände deutlich und setzen Sie Visualisierungen konsequent erkenntnisfördernd ein.",
+            "1": "Wandeln Sie textlastigere Folien in strukturierende Schaubilder oder aussagekräftige Belege um.",
+            "2": "Sie haben ein klares, reduziertes Folienkonzept eingesetzt und Materialien sinnvoll eingebunden.",
+            "3": "Ihre Visualisierungen boten durchweg echten Erkenntnisgewinn und unterstützten die Argumentation funktional."
+          }
+        },
+        "description": "Schaubilder, Diagramme und reduzierte Folien bieten echten Erkenntnisgewinn statt bloßer Textwiederholung."
+      },
+      {
+        "id": "quellenkritik-zitation",
+        "category": "Medien, Quellen & Handout",
+        "label": "Quellenkritik & vollständige Zitation inkl. Thesenpapier/Handout",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Ergänze ein einheitliches, vollständiges Quellenverzeichnis sowie nachvollziehbare Belege auf Folien und Thesenpapier.",
+            "1": "Belege auch Grafiken und einzelne Thesen auf Folien/Thesenpapier durchgängig einheitlich und prüfe die Verlässlichkeit einzelner Webquellen.",
+            "2": "Quellenangaben und Zitation waren vollständig und das Thesenpapier/Handout übersichtlich aufbereitet.",
+            "3": "Deine Quellenauswahl war kritisch reflektiert, durchgängig korrekt zitiert und das Thesenpapier bildete einen echten Mehrwert."
+          },
+          "sie": {
+            "0": "Sorgen Sie für eine vollständige, einheitliche Zitation und erstellen Sie ein strukturiertes Thesenpapier.",
+            "1": "Vereinheitlichen Sie die Belegweise auf Folien und Thesenpapier und reflektieren Sie die Verlässlichkeit einzelner Quellen stärker.",
+            "2": "Quellenangaben und Zitation waren vollständig und das Thesenpapier übersichtlich gestaltet.",
+            "3": "Ihre Quellenarbeit war kritisch reflektiert, formal einwandfrei belegt und das Thesenpapier bot echten Mehrwert."
+          }
+        },
+        "description": "Kritisch geprüfte Quellenauswahl, formal einheitliche Zitation und ein strukturiertes Thesenpapier/Handout."
+      },
+      {
+        "id": "rueckfragen-kolloquium",
+        "category": "Vortrag & Rhetorik",
+        "label": "Umgang mit Rückfragen",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Bereite für die anschließende Diskussion vertiefende Zusatzfakten und mögliche Gegenargumente zu deiner These vor.",
+            "1": "Bleibe bei kritischen Nachfragen noch stärker bei den konkreten Belegen aus deiner Recherche, statt auszuweichen.",
+            "2": "Du hast Rückfragen sachlich präzise, fachlich sicher und dialogbereit beantwortet.",
+            "3": "In der Fragerunde hast du Nachfragen souverän aufgegriffen, fachlich erweitert und auch komplexe Einwände produktiv weitergedacht."
+          },
+          "sie": {
+            "0": "Bereiten Sie für das anschließende Gespräch vertiefendes Material und tragfähige Gegenpositionen vor.",
+            "1": "Stützen Sie Ihre Antworten bei kritischen Nachfragen noch unmittelbarer auf konkrete Belege Ihrer Recherche.",
+            "2": "Sie haben Rückfragen sachlich präzise, fundiert und dialogbereit beantwortet.",
+            "3": "In der Diskussion haben Sie Nachfragen souverän aufgegriffen, vertieft und komplexe Einwände produktiv weitergeführt."
+          }
+        },
+        "description": "In der Diskussion werden kritische Nachfragen fachlich fundiert beantwortet und Argumente produktiv weitergedacht."
+      },
+      {
+        "id": "zeitmanagement",
+        "category": "Medien, Quellen & Handout",
+        "label": "Zeitmanagement (12–15 Min.)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Plane verbindliche Zeitmarken für Einleitung, Analyse und Fazit und prüfe den Ablauf in einer Probe auf Zeit.",
+            "1": "Kürze den deskriptiven Einstiegsteil leicht, um für Analyse (AFB II) und Urteil (AFB III) mehr Zeit zu behalten.",
+            "2": "Dein Zeitmanagement war stimmig; die Gesamtdauer lag sicher im Rahmen von 12–15 Minuten.",
+            "3": "Du hast den Zeitkorridor von 12–15 Minuten exakt getroffen und auch im Schlussteil genügend Raum für das Urteil gelassen."
+          },
+          "sie": {
+            "0": "Legen Sie feste Zeitmarken je Abschnitt fest und kontrollieren Sie diese in einer Generalprobe.",
+            "1": "Straffen Sie den beschreibenden Anteil leicht, um mehr Zeit für Analyse und Urteilsbildung zu sichern.",
+            "2": "Ihr Zeitmanagement war stimmig; der Vortrag lag sicher im vorgegebenen Rahmen.",
+            "3": "Sie haben das Zeitfenster von 12–15 Minuten exakt eingehalten und dem Urteilsteil angemessenen Raum gegeben."
+          }
+        },
+        "description": "Der Vortrag nutzt den Zielkorridor von 12–15 Minuten präzise, ohne das Urteil am Schluss zu verkürzen."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "sek2-praesentationspruefung",
+    "title": "Präsentationsprüfung / Kolloquium",
+    "subtitle": "Sek II · Abitur-Training · 2 Phasen (15 + 15 Min.)",
+    "level": "sek2",
+    "scaleMode": 4,
+    "addressForm": "du",
+    "isPeerMode": false,
+    "groupMode": false,
+    "phaseWeightRatio": "1:1",
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Phase 1: Vortrag",
+        "minSec": 780,
+        "maxSec": 930
+      },
+      {
+        "id": "qa",
+        "label": "Phase 2: Fachgespräch",
+        "minSec": 780,
+        "maxSec": 930
+      }
+    ],
+    "criteria": [
+      {
+        "id": "pruefung-einstieg",
+        "category": "Phase 1: Präsentation – Struktur",
+        "label": "Problemorientierter Einstieg & Prüfungs-Leitfrage",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Stelle dem Vortrag eine präzise, problemhaltige Prüfungs-Leitfrage voran.",
+            "1": "Formuliere die Leitfrage noch stärker so, dass sie eine echte Abwägung im Sinne des AFB III einfordert.",
+            "2": "Du hast problemorientiert begonnen und die Leitfrage klar abgeleitet.",
+            "3": "Dein Einstieg hat das Prüfungsproblem präzise eröffnet und eine tragfähige, prüfungswürdige Leitfrage gesetzt."
+          },
+          "sie": {
+            "0": "Stellen Sie dem Vortrag eine präzise, problemorientierte Leitfrage voran.",
+            "1": "Schärfen Sie die Leitfrage noch deutlicher auf eine bewertende Problemstellung im AFB III zu.",
+            "2": "Sie haben problemorientiert begonnen und die Leitfrage klar abgeleitet.",
+            "3": "Ihr Einstieg hat die Prüfungsaufgabe präzise eröffnet und eine analytisch tragfähige Leitfrage gesetzt."
+          }
+        },
+        "description": "Der Einstieg eröffnet die Prüfungsaufgabe prägnant und setzt eine tragfähige, auf Abwägung zielende Leitfrage (APO-GOSt NRW)."
+      },
+      {
+        "id": "pruefung-stringenz",
+        "category": "Phase 1: Präsentation – Struktur",
+        "label": "Stringenz, Überleitungen & zuspitzendes Fazit",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Halte den roten Faden konsequent auf die Leitfrage gerichtet und vermeide unverbundene Einzelfakten.",
+            "1": "Verzahne die Teilschritte enger miteinander und spitze das Fazit noch klarer auf ein eindeutiges Ergebnis zu.",
+            "2": "Die Struktur war klar nachvollziehbar mit schlüssigen Übergängen und einem guten Fazit.",
+            "3": "Dein Gedankengang war durchgängig stringent und lief auf eine pointierte, überzeugende Beantwortung der Leitfrage zu."
+          },
+          "sie": {
+            "0": "Richten Sie alle Abschnitte konsequent auf die Leitfrage aus und schließen Sie mit einer Synthese.",
+            "1": "Verzahnen Sie die Teilschritte enger und pointieren Sie das Fazit noch entschiedener.",
+            "2": "Die Struktur war klar nachvollziehbar mit schlüssigen Übergängen und stimmigem Fazit.",
+            "3": "Ihr Gedankengang war durchgehend stringent und mündete in eine pointierte Beantwortung der Leitfrage."
+          }
+        },
+        "description": "Geschlossener Gedankengang entlang der Leitfrage mit deutlichen Zäsuren und pointiertem Schlussurteil."
+      },
+      {
+        "id": "pruefung-inhalt-afb12",
+        "category": "Phase 1: Präsentation – Fachinhalt",
+        "label": "Fachliche Richtigkeit & Tiefe (AFB I/II)",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Schließe zunächst die fachlichen Wissens- und Verständnislücken anhand der verbindlichen Fachkonzepte.",
+            "1": "Vertiefe die fachlichen Zusammenhänge und vermeide ungenaue Vereinfachungen an kritischen Stellen.",
+            "2": "Du hast die fachlichen Inhalte sicher, korrekt und analytisch fundiert dargestellt.",
+            "3": "Deine fachliche Durchdringung war auf Abitur-Spitzenniveau: präzise, tiefgründig und durchgängig korrekt."
+          },
+          "sie": {
+            "0": "Beheben Sie zunächst die fachlichen Lücken anhand der zentralen Konzepte und Primärquellen.",
+            "1": "Vertiefen Sie die analytischen Zusammenhänge und vermeiden Sie unpräzise Vereinfachungen.",
+            "2": "Sie haben die fachlichen Inhalte korrekt und analytisch fundiert dargestellt.",
+            "3": "Ihre fachliche Durchdringung entsprach hohem Prüfungsniveau: präzise, tiefgründig und fehlerfrei."
+          }
+        },
+        "description": "Tiefgründige, fehlerfreie und fachmethodisch sichere Bearbeitung der Sach- und Analyseebene (AFB I/II)."
+      },
+      {
+        "id": "pruefung-urteil-afb3",
+        "category": "Phase 1: Präsentation – Fachinhalt",
+        "label": "Eigenständige Problematisierung & Urteil (AFB III)",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Entwickle eine begründete Abwägung im AFB III unter Offenlegung deiner Bewertungskriterien.",
+            "1": "Bewerte Gegenargumente noch expliziter, statt dein Ergebnis vorschnell als einzig mögliche Antwort zu setzen.",
+            "2": "Du hast eigenständig abgewogen und eine nachvollziehbar begründete Beurteilung entwickelt.",
+            "3": "Du hast die Problematik selbstständig multiperspektivisch gewichtet und ein hochreflektiertes Eigenurteil begründet."
+          },
+          "sie": {
+            "0": "Formulieren Sie eine kriteriengeleitete Abwägung und eigenständige Beurteilung im AFB III.",
+            "1": "Gewichten Sie Gegenargumente expliziter, bevor Sie Ihr abschließendes Urteil fällen.",
+            "2": "Sie haben eigenständig abgewogen und eine tragfähige Beurteilung formuliert.",
+            "3": "Sie haben die Problematik eigenständig multiperspektivisch gewichtet und ein überzeugendes Eigenurteil begründet."
+          }
+        },
+        "description": "Multiperspektivische Problematisierung, Abwägung von Gegenargumenten und begründete Stellungnahme (AFB III)."
+      },
+      {
+        "id": "pruefung-vortrag-register",
+        "category": "Phase 1: Präsentation – Darstellung",
+        "label": "Souveräner freier Vortrag & Fachsprache",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Löse dich von abgelesenen Passagen und trainiere das freie Sprechen mit exakten Fachbegriffen.",
+            "1": "Nutze durchgängig präzise Fachtermini statt alltagssprachlicher Umschreibungen.",
+            "2": "Du hast flüssig, weitgehend frei und fachsprachlich sicher vorgetragen.",
+            "3": "Du hast völlig frei, präzise und mit souveräner Beherrschung der Fachsprache präsentiert."
+          },
+          "sie": {
+            "0": "Lösen Sie sich vom Ablesen und trainieren Sie den freien Vortrag unter Nutzung der Fachsprache.",
+            "1": "Verwenden Sie noch konsequenter präzise Fachtermini statt alltagssprachlicher Umschreibungen.",
+            "2": "Sie haben flüssig, weitgehend frei und fachsprachlich sicher vorgetragen.",
+            "3": "Sie haben völlig frei, präzise und mit souveräner Beherrschung der Fachsprache präsentiert."
+          }
+        },
+        "description": "Freier, flüssiger Prüfungsvortrag mit souveräner Beherrschung der jeweiligen Fachsprache."
+      },
+      {
+        "id": "pruefung-rhetorik",
+        "category": "Phase 1: Präsentation – Darstellung",
+        "label": "Rhetorik, Modulation & Präsenz",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Achte auf eine ruhige Grundhaltung, gleichmäßiges Tempo und konstanten Blickkontakt zum Prüfungsausschuss.",
+            "1": "Steuere dein Sprechtempo in dichten Erklärungsphasen etwas ruhiger und setze gezielte Pausen.",
+            "2": "Du bist sicher aufgetreten und hast mit deutlicher Stimme und gutem Blickkontakt vorgetragen.",
+            "3": "Deine ruhige Präsenz, präzise Betonung und bewusste Pausensetzung wirkten prüfungssicher und professionell."
+          },
+          "sie": {
+            "0": "Achten Sie auf ruhige Körpersprache, gleichmäßiges Tempo und direkten Blickkontakt zum Ausschuss.",
+            "1": "Verlangsamen Sie in analytisch dichten Passagen leicht das Tempo und setzen Sie Zäsuren.",
+            "2": "Sie sind sicher aufgetreten und haben mit deutlicher Stimme und gutem Blickkontakt vorgetragen.",
+            "3": "Ihre ruhige Präsenz, präzise Betonung und bewussten Pausen wirkten außerordentlich prüfungssicher."
+          }
+        },
+        "description": "Prüfungssichere Präsenz, ruhiges Tempo bei hoher Informationsdichte und direkter Kontakt zum Fachausschuss."
+      },
+      {
+        "id": "pruefung-medien",
+        "category": "Phase 1: Präsentation – Medien & Belege",
+        "label": "Funktionale Visualisierung & Medieneinsatz",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Reduziere Textfolien konsequent und setze visuelle Darstellungen gezielt als Arbeitsgrundlage ein.",
+            "1": "Verknüpfe gezeigte Grafiken noch direkter mit deiner mündlichen Analyse, statt sie nur nebenbei anzuzeigen.",
+            "2": "Deine Folien bzw. Medien waren funktional, übersichtlich und passend in den Vortrag eingebunden.",
+            "3": "Deine Medienwahl und Visualisierungen haben komplexe Zusammenhänge unmittelbar sichtbar gemacht."
+          },
+          "sie": {
+            "0": "Reduzieren Sie reine Textfolien deutlich und nutzen Sie gezielte, verständnisfördernde Visualisierungen.",
+            "1": "Greifen Sie gezeigte Grafiken in der mündlichen Analyse noch konsequenter Punkt für Punkt auf.",
+            "2": "Ihre Medien waren funktional, klar gestaltet und sinnvoll eingebunden.",
+            "3": "Ihre Medienwahl und Visualisierungen machten komplexe Zusammenhänge unmittelbar transparent."
+          }
+        },
+        "description": "Funktionaler, strukturierender Medieneinsatz zur Veranschaulichung komplexer Modelle, Daten oder Quellen."
+      },
+      {
+        "id": "pruefung-quellen",
+        "category": "Phase 1: Präsentation – Medien & Belege",
+        "label": "Quellenkritik, Zitation & Dokumentation",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Überarbeite die formale Zitation vollständig und prüfe die Seriosität deiner verwendeten Quellen.",
+            "1": "Ergänze bei einzelnen Abbildungen bzw. Zitaten die exakte Fundstelle direkt auf der jeweiligen Folie.",
+            "2": "Quellenbelege und Dokumentation waren vollständig und formal sauber gearbeitet.",
+            "3": "Quellenauswahl, quellenkritische Einordnung und formale Zitation waren vorbildlich und prüfungsreif."
+          },
+          "sie": {
+            "0": "Sorgen Sie für eine durchgängig korrekte Zitation und überprüfen Sie die Qualität Ihrer Quellen.",
+            "1": "Ergänzen Sie bei einzelnen Abbildungen und Zitaten jeweils direkte Fundstellenangaben.",
+            "2": "Quellenbelege und Dokumentation waren vollständig und formal sauber aufbereitet.",
+            "3": "Quellenauswahl, quellenkritische Einordnung und formale Zitation waren vorbildlich und prüfungsreif."
+          }
+        },
+        "description": "Reflektierte Quellenkritik, lückenlose Belegangaben direkt am Material und formale Korrektheit."
+      },
+      {
+        "id": "zeitmanagement",
+        "category": "Phase 1: Präsentation – Struktur",
+        "label": "Zeitmanagement Vortrag (ca. 15 Min.)",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "talk",
+        "feedback": {
+          "du": {
+            "0": "Trainiere den Vortrag unbedingt mit Stoppuhr auf die Prüfungsdauer von ca. 15 Minuten hin.",
+            "1": "Feile an der Zeitverteilung zwischen Hauptteil und Fazit, um punktgenau im Prüfungskorridor zu landen.",
+            "2": "Deine Vortragszeit passte gut in den Zielkorridor der ersten Prüfungsphase.",
+            "3": "Du hast die 15-Minuten-Vorgabe der Prüfungsphase exakt getroffen und optimal ausgeschöpft."
+          },
+          "sie": {
+            "0": "Üben Sie den Vortrag zwingend mit Stoppuhr auf die geforderte Dauer von ca. 15 Minuten.",
+            "1": "Justieren Sie die Zeitanteile zwischen Analyse und Fazit noch präziser nach.",
+            "2": "Ihre Vortragszeit lag sicher im Zielkorridor der ersten Prüfungsphase.",
+            "3": "Sie haben die 15-Minuten-Vorgabe der Präsentationsphase exakt getroffen und optimal genutzt."
+          }
+        },
+        "description": "Die Präsentationsphase schöpft den vorgegebenen Prüfungsrahmen von ca. 15 Minuten optimal aus."
+      },
+      {
+        "id": "kolloquium-prozessreflexion",
+        "category": "Phase 2: Fachgespräch / Kolloquium",
+        "label": "Reflexion des Arbeits- & Erkenntnisprozesses",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "phaseId": "qa",
+        "feedback": {
+          "du": {
+            "0": "Bereite eine kurze Reflexion darüber vor, wie du vorgegangen bist und wo methodische Grenzen deiner Arbeit lagen.",
+            "1": "Begründe noch genauer, warum du bestimmte Perspektiven oder Quellen bewusst ausgewählt bzw. verworfen hast.",
+            "2": "Du konntest deine Arbeitsweise, Quellenwahl und Vorgehensweise nachvollziehbar reflektieren.",
+            "3": "Du hast Recherchewege, methodische Entscheidungen und Grenzen deines Ansatzes außerordentlich ehrlich und reflektiert begründet."
+          },
+          "sie": {
+            "0": "Bereiten Sie eine klare Reflexion Ihres Arbeitsprozesses sowie methodischer Grenzen vor.",
+            "1": "Begründen Sie bewusste Schwerpunktsetzungen und verworfene Alternativen im Prozess noch präziser.",
+            "2": "Sie konnten Ihre Arbeitsweise, Materialauswahl und Methodik nachvollziehbar reflektieren.",
+            "3": "Sie haben Rechercheweg, methodische Entscheidungen und Grenzen Ihres Ansatzes hochreflektiert begründet."
+          }
+        },
+        "description": "Methodische Entscheidungen, Recherchewege und Grenzen des eigenen Vorgehens werden offen reflektiert."
+      },
+      {
+        "id": "kolloquium-impulse",
+        "category": "Phase 2: Fachgespräch / Kolloquium",
+        "label": "Souveräner Umgang mit Prüfungs-Impulsen & Transfer",
+        "weight": 3,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "phaseId": "qa",
+        "feedback": {
+          "du": {
+            "0": "Übe das Reagieren auf offene Transferfragen, indem du Verbindungen zu anderen Unterrichtseinheiten herstellst.",
+            "1": "Höre den Impuls bis zum Ende genau an und verknüpfe deine Antwort gezielt mit übergeordneten Kursthemen.",
+            "2": "Du bist sicher auf die Prüfungs-Impulse eingegangen und konntest Transferbezüge herstellen.",
+            "3": "Du hast neue Impulse sofort aufgegriffen, flexibel auf unbekannte Kontexte übertragen und den Dialog auf Augenhöhe geführt."
+          },
+          "sie": {
+            "0": "Trainieren Sie Transferfragen gezielt, indem Sie Verknüpfungen zu angrenzenden Themenfeldern vorbereiten.",
+            "1": "Greifen Sie den Kern des Impulses noch fokussierter auf und verknüpfen Sie ihn mit übergeordneten Kursthemen.",
+            "2": "Sie sind sicher auf Prüfungs-Impulse eingegangen und haben tragfähige Transferbezüge geleistet.",
+            "3": "Sie haben neue Impulse unmittelbar aufgegriffen, flexibel transferiert und das Prüfungsgespräch auf hohem Niveau geführt."
+          }
+        },
+        "description": "Neue Impulse des Ausschusses werden flexibel aufgegriffen und auf übergeordnete Kursthemen transferiert."
+      },
+      {
+        "id": "kolloquium-argumentation",
+        "category": "Phase 2: Fachgespräch / Kolloquium",
+        "label": "Präzise Argumentation & Selbstkorrektur im Gespräch",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Strukturiere Gesprächsantworten in drei Schritten: klare These, fachliche Begründung und konkretes Beispiel.",
+            "1": "Belege spontane Antworten noch konsequenter mit konkreten Fachbegriffen oder Beispielen statt allgemeiner Aussagen.",
+            "2": "Du hast im Fachgespräch argumentativ sicher geantwortet und auf Nachfragen sachgerecht reagiert.",
+            "3": "Deine Antworten im Kolloquium waren präzise belegt; Einwände hast du konstruktiv genutzt und eigene Positionen souverän weiterentwickelt."
+          },
+          "sie": {
+            "0": "Strukturieren Sie Gesprächsantworten klar in Kernaussage, fachliche Begründung und Beispiel.",
+            "1": "Untermauern Sie spontane Antworten noch stärker mit exakten Fachtermini und Belegen.",
+            "2": "Sie haben im Fachgespräch argumentativ sicher geantwortet und auf Nachfragen angemessen reagiert.",
+            "3": "Ihre Antworten im Kolloquium waren präzise belegt; Einwände nutzten Sie konstruktiv zur Vertiefung Ihrer Position."
+          }
+        },
+        "description": "Antworten im Fachgespräch sind präzise belegt; Einwände werden konstruktiv zur Schärfung der Position genutzt."
+      },
+      {
+        "id": "zeitmanagement-qa",
+        "category": "Phase 2: Fachgespräch / Kolloquium",
+        "label": "Gesprächsführung & Zeitnutzung im Kolloquium",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "phaseId": "qa",
+        "feedback": {
+          "du": {
+            "0": "Vermeide lange Monologe im Fachgespräch und halte Raum für einen echten Dialog mit dem Ausschuss.",
+            "1": "Komme bei Antworten etwas schneller zum Kernpunkt, damit im Gespräch genügend Themenfelder Platz finden.",
+            "2": "Deine Gesprächsbeiträge hatten eine gute Länge und ließen Raum für vertiefende Nachfragen.",
+            "3": "Du hast den Zeitrahmen des Kolloquiums mit prägnanten, gehaltvollen Gesprächsbeiträgen optimal genutzt."
+          },
+          "sie": {
+            "0": "Vermeiden Sie überlange Monologe im Kolloquium und reagieren Sie kompakter auf Nachfragen.",
+            "1": "Fokussieren Sie Ihre Antworten schneller auf den Kernpunkt, um Raum für weitere Vertiefungen zu lassen.",
+            "2": "Ihre Gesprächsbeiträge hatten eine ausgewogene Länge und ermöglichten einen flüssigen Dialog.",
+            "3": "Sie haben den Zeitrahmen des Kolloquiums mit prägnanten und gehaltvollen Beiträgen optimal genutzt."
+          }
+        },
+        "description": "Prägnante, dialogorientierte Gesprächsbeiträge ermöglichen eine breite Abdeckung der Prüfungsbereiche."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "peer-zwei-sterne",
+    "title": "Peer-Feedback „2 Sterne, 1 Wunsch“",
+    "subtitle": "Schüler-Modus · Sek I & Sek II · Flexibel",
+    "level": "sek1",
+    "scaleMode": 3,
+    "addressForm": "du",
+    "isPeerMode": true,
+    "groupMode": false,
+    "phases": [
+      {
+        "id": "talk",
+        "label": "Vortrag",
+        "minSec": 180,
+        "maxSec": 600
+      }
+    ],
+    "criteria": [
+      {
+        "id": "peer-einstieg",
+        "category": "Aufbau",
+        "label": "Klarer Einstieg & verständlicher Aufbau",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Starte mit einer kurzen Begrüßung, dem Thema und einer klaren Reihenfolge deiner Punkte.",
+            "1": "Erkläre am Anfang kurz in zwei Sätzen, welche Punkte nacheinander kommen.",
+            "2": "Der Aufbau deines Vortrags war gut erkennbar und verständlich.",
+            "3": "Dein Einstieg hat sofort neugierig gemacht und man konnte dem Aufbau leicht folgen."
+          },
+          "sie": {
+            "0": "Starten Sie mit einer klaren Themenvorstellung und der Abfolge Ihrer Punkte.",
+            "1": "Nennen Sie am Anfang kurz die Reihenfolge Ihrer Hauptpunkte.",
+            "2": "Der Aufbau Ihres Vortrags war gut erkennbar und verständlich.",
+            "3": "Ihr Einstieg hat sofort Interesse geweckt und dem Aufbau konnte man sehr gut folgen."
+          }
+        },
+        "description": "Zu Beginn wird klar gesagt, worum es geht und welche Punkte nacheinander kommen."
+      },
+      {
+        "id": "peer-erklaerung",
+        "category": "Inhalt",
+        "label": "Thema verständlich erklärt & gute Beispiele",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Nimm dir für den Hauptpunkt ein konkretes Beispiel, damit alle sofort verstehen, worum es geht.",
+            "1": "Erkläre schwierige Wörter noch mit einem kurzen Beispiel aus dem Alltag.",
+            "2": "Man konnte deine Erklärungen gut verstehen und die wichtigsten Infos waren dabei.",
+            "3": "Du hast das Thema super verständlich erklärt und richtig gute Beispiele gefunden."
+          },
+          "sie": {
+            "0": "Ergänzen Sie im Hauptteil ein konkretes Beispiel zur Veranschaulichung.",
+            "1": "Erläutern Sie schwierige Begriffe noch durch ein kurzes, anschauliches Beispiel.",
+            "2": "Ihre Erklärungen waren gut verständlich und enthielten die wichtigsten Informationen.",
+            "3": "Sie haben das Thema hervorragend verständlich erklärt und sehr treffende Beispiele gewählt."
+          }
+        },
+        "description": "Wichtige Zusammenhänge und neue Wörter werden so erklärt, dass die Klasse sie gut versteht."
+      },
+      {
+        "id": "peer-frei-blick",
+        "category": "Vortrag",
+        "label": "Frei gesprochen & Blickkontakt gehalten",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Löse dich beim Sprechen häufiger vom Zettel und schaue beim Erklären in die Gruppe.",
+            "1": "Schreibe nur kurze Stichworte auf deine Karte, dann musst du noch seltener heruntergucken.",
+            "2": "Du hast meistens frei gesprochen und regelmäßig Blickkontakt gehalten.",
+            "3": "Du hast richtig frei gesprochen und oft freundlich in die Runde geschaut."
+          },
+          "sie": {
+            "0": "Lösen Sie sich beim Sprechen häufiger vom Textblatt und halten Sie Blickkontakt.",
+            "1": "Nutzen Sie kürzere Stichworte auf den Notizen, um noch seltener abzulesen.",
+            "2": "Sie haben überwiegend frei gesprochen und regelmäßig Blickkontakt gehalten.",
+            "3": "Sie haben sehr frei gesprochen und offenen Blickkontakt in die Runde gehalten."
+          }
+        },
+        "description": "Es wird möglichst frei von Karten gesprochen und freundlich Blickkontakt in die Runde gehalten."
+      },
+      {
+        "id": "peer-stimme",
+        "category": "Vortrag",
+        "label": "Angenehme Lautstärke & gutes Sprechtempo",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Sprich bitte etwas langsamer und kräftiger, damit auch hinten alles gut ankommt.",
+            "1": "Sprich in den letzten Reihen noch ein bisschen lauter und mache nach wichtigen Sätzen eine kurze Pause.",
+            "2": "Deine Lautstärke und dein Sprechtempo waren angenehm.",
+            "3": "Man konnte dich überall super verstehen und dein Tempo war genau richtig."
+          },
+          "sie": {
+            "0": "Sprechen Sie bitte etwas langsamer und lauter, um überall gut verständlich zu sein.",
+            "1": "Sprechen Sie für die hinteren Reihen noch etwas kräftiger und setzen Sie kleine Pausen.",
+            "2": "Ihre Lautstärke und Ihr Sprechtempo waren angenehm.",
+            "3": "Sie waren im ganzen Raum hervorragend zu verstehen und hatten ein sehr angenehmes Tempo."
+          }
+        },
+        "description": "Lautstärke, deutliche Aussprache und Sprechtempo sind im ganzen Raum angenehm verständlich."
+      },
+      {
+        "id": "peer-medien",
+        "category": "Medien",
+        "label": "Plakat oder Folien hilfreich & gut lesbar",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Zeige lieber wenige große Stichworte und ein passendes Bild statt viel kleinem Text.",
+            "1": "Schreibe auf das Plakat oder die Folien noch etwas weniger Text und mache die Schrift größer.",
+            "2": "Dein Medium war sauber gestaltet und man konnte alles gut erkennen.",
+            "3": "Dein Plakat bzw. deine Folien waren richtig übersichtlich, gut lesbar und haben beim Verstehen geholfen."
+          },
+          "sie": {
+            "0": "Zeigen Sie wenige große Stichworte und aussagekräftige Bilder statt kleiner Textblöcke.",
+            "1": "Reduzieren Sie den Text auf dem Medium etwas und vergrößern Sie die Schrift.",
+            "2": "Ihr Medium war sauber gestaltet und gut erkennbar.",
+            "3": "Ihr Plakat bzw. Ihre Folien waren sehr übersichtlich, gut lesbar und eine echte Verständnishilfe."
+          }
+        },
+        "description": "Plakat, Tafelbild oder Folien haben große Schrift, wenig Text und helfen beim Verstehen."
+      }
+    ]
+  }
+]

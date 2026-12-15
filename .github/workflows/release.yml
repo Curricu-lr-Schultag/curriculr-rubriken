@@ -1,0 +1,57 @@
+name: Release
+
+# Nur bei einem gepushten Versions-Tag, nie bei einem Branch-Push.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: GitHub Release aus dem Changelog
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Version prüfen
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          expected="v$(node -p "require('./package.json').version")"
+          if [ "$TAG" != "$expected" ]; then
+            echo "Tag $TAG passt nicht zu package.json ($expected)." >&2
+            exit 1
+          fi
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm audit --audit-level=high
+      - run: npm run build
+      - name: Changelog-Abschnitt extrahieren
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          version="${TAG#v}"
+          awk -v v="$version" '
+            /^## \[/ { if (found) exit; if (index($0, "## [" v "]") == 1) { found = 1; next } }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          if [ ! -s release-notes.md ]; then
+            echo "Kein Abschnitt für Version $version in CHANGELOG.md gefunden." >&2
+            exit 1
+          fi
+      - name: Release erstellen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp dist/index.html curriculr-rubriken.html
+          flags=""
+          case "$TAG" in *-beta.*) flags="--prerelease" ;; esac
+          gh release create "$TAG" --title "$TAG" --notes-file release-notes.md $flags \
+            curriculr-rubriken.html LICENSE THIRD_PARTY.md src/fonts/OFL.txt

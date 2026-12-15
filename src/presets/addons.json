@@ -1,0 +1,419 @@
+[
+  {
+    "id": "addon-mint",
+    "title": "MINT (Bio / Ch / Ph / Ma)",
+    "shortLabel": "MINT",
+    "description": "Naturwissenschaftliche Fragestellung, Experiment/Modell und Diagramme/Messwerte.",
+    "supportsLanguageRatio": false,
+    "criteria": [
+      {
+        "id": "mint-fragestellung",
+        "category": "Fach-Add-on: MINT",
+        "label": "Naturwissenschaftliche Fragestellung & Annahmen",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Stelle eine konkrete naturwissenschaftliche Ausgangsfrage bzw. Hypothese voran und benenne zentrale Annahmen.",
+            "1": "Formuliere vor der Auswertung noch expliziter, welche Hypothese du prüfst und unter welchen Bedingungen sie gilt.",
+            "2": "Fragestellung und grundlegende Annahmen wurden nachvollziehbar eingeführt.",
+            "3": "Du hast eine klare naturwissenschaftliche Fragestellung bzw. Hypothese formuliert und deine Modellannahmen präzise offengelegt."
+          },
+          "sie": {
+            "0": "Stellen Sie eine konkrete naturwissenschaftliche Fragestellung bzw. Hypothese voran und benennen Sie Annahmen.",
+            "1": "Formulieren Sie vor der Auswertung expliziter, welche Hypothese geprüft wird und welche Bedingungen gelten.",
+            "2": "Fragestellung und grundlegende Annahmen wurden nachvollziehbar dargestellt.",
+            "3": "Sie haben eine klare naturwissenschaftliche Fragestellung bzw. Hypothese formuliert und Modellannahmen präzise offengelegt."
+          }
+        },
+        "description": "Untersuchungsfrage oder Hypothese sowie Modellannahmen werden naturwissenschaftlich-mathematisch klar formuliert (KLP MINT NRW)."
+      },
+      {
+        "id": "mint-experiment-modell",
+        "category": "Fach-Add-on: MINT",
+        "label": "Funktionaler Einsatz & Deutung von Experiment / Modell",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Erkläre bei Experimenten und Modellen nicht nur, was passiert, sondern auch warum und wo Grenzen des Modells liegen.",
+            "1": "Trenne noch schärfer zwischen reiner Beobachtung/Messung und anschließender Erklärung auf Modell- oder Teilchenebene.",
+            "2": "Du hast Experiment oder Modell sinnvoll eingebunden und nachvollziehbar gedeutet.",
+            "3": "Experiment bzw. Modell waren passgenau eingesetzt; du hast Beobachtung und naturwissenschaftliche Deutung sauber getrennt."
+          },
+          "sie": {
+            "0": "Erläutern Sie bei Modellen und Experimenten sowohl die kausale Deutung als auch die Grenzen der Darstellung.",
+            "1": "Trennen Sie noch schärfer zwischen Beobachtung/Befund und nachfolgender Erklärung auf Modellebene.",
+            "2": "Sie haben Experiment oder Modell sinnvoll eingebunden und nachvollziehbar gedeutet.",
+            "3": "Experiment bzw. Modell wurden passgenau eingesetzt; Beobachtung und Deutung wurden sauber getrennt."
+          }
+        },
+        "description": "Experiment, Simulation oder Modell wird funktional eingesetzt; Beobachtung und Deutung werden sauber getrennt."
+      },
+      {
+        "id": "mint-diagramme-messwerte",
+        "category": "Fach-Add-on: MINT",
+        "label": "Diagramme & Messwerte (Diagrammtyp, Achsen, Einheiten)",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Achte auf den passenden Diagrammtyp und beschrifte beide Achsen immer vollständig mit Größe und Einheit.",
+            "1": "Prüfe bei deinen Diagrammen noch fehlende physikalische/mathematische Einheiten an den Achsen und benenne mögliche Messfehler.",
+            "2": "Diagrammtypen waren sinnvoll gewählt, Achsen und Einheiten korrekt beschriftet.",
+            "3": "Alle Diagramme hatten den passenden Typ, vollständige Achsenbeschriftungen mit Einheiten und wurden exakt ausgewertet."
+          },
+          "sie": {
+            "0": "Wählen Sie einen sachgerechten Diagrammtyp und beschriften Sie alle Achsen vollständig mit Größe und Einheit.",
+            "1": "Überprüfen Sie sämtliche Achsenbeschriftungen auf fehlende Einheiten und thematisieren Sie mögliche Messunsicherheiten.",
+            "2": "Diagrammtypen waren sinnvoll gewählt und Achsen sowie Einheiten korrekt beschriftet.",
+            "3": "Alle Diagramme zeigten den passenden Typ, vollständige Achsenbeschriftungen mit Einheiten und wurden präzise ausgewertet."
+          }
+        },
+        "description": "Passender Diagrammtyp, vollständig beschriftete Achsen mit physikalischen/mathematischen Einheiten und Diskussion von Messunsicherheiten."
+      }
+    ]
+  },
+  {
+    "id": "addon-gesellschaft",
+    "title": "Gesellschaftswissenschaften (Ge / Po / SoWi / Ek)",
+    "shortLabel": "Gesellschaft",
+    "description": "Quellenanalyse, Multiperspektivität und begründete Urteilsbildung.",
+    "supportsLanguageRatio": false,
+    "criteria": [
+      {
+        "id": "ges-quellenkritik",
+        "category": "Fach-Add-on: Gesellschaftswissenschaften",
+        "label": "Quellenanalyse & Quellenkritik (Kontext, Perspektivität)",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Nimm eine systematische Quellenkritik vor (Wer spricht wann, mit welcher Absicht und aus welcher Position?).",
+            "1": "Frage bei Text- oder Bildquellen noch gezielter nach Entstehungszeit, Absicht der Urheber und möglichen Verzerrungen.",
+            "2": "Du hast die verwendeten Quellen sauber in ihren Kontext eingeordnet und kritisch hinterfragt.",
+            "3": "Du hast die Quelle historisch-politisch präzise kontextualisiert und Intention sowie Standortgebundenheit sicher herausgearbeitet."
+          },
+          "sie": {
+            "0": "Führen Sie eine systematische Quellenkritik zu Urheber, Entstehungskontext und Perspektivität durch.",
+            "1": "Hinterfragen Sie Entstehungskontext, Adressatenbezug und mögliche Interessenbindungen der Quellen noch gezielter.",
+            "2": "Sie haben die verwendeten Quellen sauber kontextualisiert und kritisch eingeordnet.",
+            "3": "Sie haben die Quellen präzise kontextualisiert und Intention sowie Standortgebundenheit überzeugend herausgearbeitet."
+          }
+        },
+        "description": "Text-, Bild- oder Statistikquellen werden historisch-politisch kontextualisiert und auf Perspektivität geprüft (KLP Ge/Po/SoWi/Ek)."
+      },
+      {
+        "id": "ges-multiperspektivitaet",
+        "category": "Fach-Add-on: Gesellschaftswissenschaften",
+        "label": "Multiperspektivität (Gegenposition einbezogen)",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Beziehe gezielt eine zweite Sichtweise bzw. Gegenposition betroffener Gruppen in deinen Vortrag ein.",
+            "1": "Stelle die Argumente der Gegenseite in gleicher Stärke dar, statt nur die eigene Position zu belegen.",
+            "2": "Du hast mindestens eine begründete Gegenposition nachvollziehbar in deine Darstellung einbezogen.",
+            "3": "Du hast unterschiedliche Akteurs- und Gegenperspektiven fair rekonstruiert und präzise gegeneinander abgewogen."
+          },
+          "sie": {
+            "0": "Integrieren Sie ausdrücklich eine abweichende Perspektive bzw. Gegenposition in die Analyse.",
+            "1": "Rekonstruieren Sie Gegenargumente noch differenzierter aus Sicht der jeweiligen Akteure.",
+            "2": "Sie haben wesentliche Gegenpositionen nachvollziehbar in Ihre Darstellung einbezogen.",
+            "3": "Sie haben unterschiedliche Akteurs- und Gegenperspektiven differenziert rekonstruiert und fair gegeneinander abgewogen."
+          }
+        },
+        "description": "Mindestens eine begründete Gegenposition bzw. Sichtweise weiterer Akteursgruppen wird fair einbezogen."
+      },
+      {
+        "id": "ges-urteilsbildung",
+        "category": "Fach-Add-on: Gesellschaftswissenschaften",
+        "label": "Begründete Urteilsbildung (Faktenbasis & Wertmaßstab)",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Formuliere am Ende ein eigenes Urteil, das Fakten nennt und klar sagt, an welchem Maßstab du misst.",
+            "1": "Trenne sachliche Bestandsaufnahme und eigene Bewertung noch klarer und benenne deinen Wertmaßstab explizit.",
+            "2": "Du hast ein nachvollziehbar begründetes Urteil anhand konkreter Fakten und Kriterien gefällt.",
+            "3": "Dein Sach- und Werturteil ruhte auf einer sicheren Faktenbasis und legte deine Bewertungskriterien vorbildlich offen."
+          },
+          "sie": {
+            "0": "Begründen Sie Ihr abschließendes Urteil ausdrücklich sowohl faktenbasiert als auch kriteriengeleitet.",
+            "1": "Trennen Sie Sach- und Werturteil noch schärfer und legen Sie Ihren Beurteilungsmaßstab offen.",
+            "2": "Sie haben ein nachvollziehbares Urteil auf Fakten- und Kriterienbasis gefällt.",
+            "3": "Ihr Sach- und Werturteil gründete auf gesicherten Fakten und legte die verwendeten Wertmaßstäbe transparent offen."
+          }
+        },
+        "description": "Sachurteil (Faktenbasis) und Werturteil (offengelegter Maßstab) werden nachvollziehbar voneinander unterschieden."
+      }
+    ]
+  },
+  {
+    "id": "addon-fremdsprachen",
+    "title": "Moderne Fremdsprachen (En / Fr / Sp)",
+    "shortLabel": "Fremdsprachen",
+    "description": "Aussprache, Wortschatz, Korrektheit und Interaktionsfähigkeit (optional 60 % Sprache / 40 % Inhalt).",
+    "supportsLanguageRatio": true,
+    "criteria": [
+      {
+        "id": "mfs-aussprache",
+        "category": "Fach-Add-on: Fremdsprache",
+        "label": "Aussprache & Intonation",
+        "weight": 2,
+        "isCoreContent": false,
+        "domain": "language",
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Übe die Aussprache der wichtigsten Fach- und Schlüsselwörter gezielt laut, um Verständnishürden abzubauen.",
+            "1": "Überprüfe vor dem Vortrag die Aussprache zentraler Schlüsselwörter in einem Wörterbuch mit Audiofunktion.",
+            "2": "Du hast deutlich artikuliert und eine verständliche zielsprachliche Intonation gezeigt.",
+            "3": "Deine Aussprache und Satzmelodie waren authentisch, flüssig und in der Zielsprache sehr leicht verständlich."
+          },
+          "sie": {
+            "0": "Trainieren Sie die korrekte Aussprache der Schlüsselbegriffe vorab laut, um die Verständlichkeit zu sichern.",
+            "1": "Kontrollieren Sie vorab die Betonung und Lautung zentraler Schlüsselwörter gezielt.",
+            "2": "Sie haben deutlich artikuliert und eine sichere zielsprachliche Intonation gezeigt.",
+            "3": "Ihre Aussprache und Intonation waren authentisch, flüssig und hervorragend verständlich."
+          }
+        },
+        "description": "Verständliche, zielsprachliche Aussprache und natürliche Satzmelodie auch bei Fach- und Schlüsselwörtern (KLP En/Fr/Sp)."
+      },
+      {
+        "id": "mfs-wortschatz",
+        "category": "Fach-Add-on: Fremdsprache",
+        "label": "Wortschatz & Kompensationsstrategien",
+        "weight": 2,
+        "isCoreContent": false,
+        "domain": "language",
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Bereite eine feste Wortliste der wichtigsten 10–15 Themenbegriffe und Umschreibungshilfen in der Zielsprache vor.",
+            "1": "Lege dir eine kleine Liste mit Redemitteln für Übergänge und Umschreibungen bereit, statt ins Deutsche zu wechseln.",
+            "2": "Dein Wortschatz war thematisch passend und ermöglichte eine verständliche Darstellung.",
+            "3": "Du verfügtest über einen treffenden, idiomatischen Fachwortschatz und konntest fehlende Begriffe geschickt umschreiben."
+          },
+          "sie": {
+            "0": "Erarbeiten Sie vorab ein gezieltes Themenvokabular sowie einfache Umschreibungsstrategien.",
+            "1": "Nutzen Sie noch häufiger zielsprachliche Verknüpfungs- und Umschreibungsformeln.",
+            "2": "Ihr Wortschatz war themengerecht und trug die Darstellung zuverlässig.",
+            "3": "Sie nutzten einen präzisen, idiomatischen Wortschatz und überbrückten Lücken souverän durch Umschreibungen."
+          }
+        },
+        "description": "Themenbezogener Wortschatz sowie aktive Umschreibungs- und Kompensationsstrategien ohne Rückfall ins Deutsche."
+      },
+      {
+        "id": "mfs-korrektheit",
+        "category": "Fach-Add-on: Fremdsprache",
+        "label": "Grammatische Korrektheit & Selbstkorrektur",
+        "weight": 2,
+        "isCoreContent": false,
+        "domain": "language",
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Formuliere beim Vortragen bewusst kürzere, klar gebaute Hauptsätze und überprüfe vorab deine Zeitformen.",
+            "1": "Achte besonders auf konsistente Zeitformen und verbale Endungen, indem du etwas ruhiger und in kürzeren Sätzen sprichst.",
+            "2": "Deine grammatischen Strukturen waren überwiegend korrekt und störten das Verständnis zu keinem Zeitpunkt.",
+            "3": "Dein Satzbau war sicher und variabel; kleine Versprecher hast du unaufgeregt und korrekt selbst verbessert."
+          },
+          "sie": {
+            "0": "Nutzen Sie kürzere, klar strukturierte Sätze und sichern Sie zentrale grammatische Muster vorab ab.",
+            "1": "Achten Sie insbesondere auf konsistente Zeitformen und Satzstellung durch leicht reduziertes Tempo.",
+            "2": "Die grammatischen Strukturen waren überwiegend korrekt und durchgehend verständlich.",
+            "3": "Ihre grammatische Sicherheit war hoch; vereinzelte Fehler wurden souverän selbst korrigiert."
+          }
+        },
+        "description": "Überwiegend korrekte Grammatik und Satzbau; erkennbare Selbstkorrektur bei vereinzelten Versprechern."
+      },
+      {
+        "id": "mfs-interaktion",
+        "category": "Fach-Add-on: Fremdsprache",
+        "label": "Interaktionsfähigkeit bei Nachfragen",
+        "weight": 2,
+        "isCoreContent": false,
+        "domain": "language",
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Übe typische Frage-Antwort-Wendungen in der Zielsprache, um im Gespräch handlungsfähig zu bleiben.",
+            "1": "Nutze in der Fragerunde gezielt Rückfrage-Formeln in der Zielsprache, wenn du kurz Zeit zum Nachdenken brauchst.",
+            "2": "Du konntest auf Nachfragen spontan und verständlich in der Zielsprache reagieren.",
+            "3": "Du hast Nachfragen in der Zielsprache spontan, flüssig und interaktiv beantwortet und nachgefragt, wenn etwas unklar war."
+          },
+          "sie": {
+            "0": "Trainieren Sie grundlegende Reaktionsmuster in der Zielsprache für das anschließende Gespräch.",
+            "1": "Setzen Sie bei Rückfragen gezielt zielsprachliche Klärungs- und Überbrückungsformeln ein.",
+            "2": "Sie konnten auf Rückfragen spontan und verständlich in der Zielsprache antworten.",
+            "3": "Sie haben in der Zielsprache spontan, flüssig und dialogorientiert auf sämtliche Nachfragen reagiert."
+          }
+        },
+        "description": "Spontane, adressatengerechte Reaktionsfähigkeit auf Nachfragen in der Zielsprache."
+      }
+    ]
+  },
+  {
+    "id": "addon-kultur",
+    "title": "Deutsch / Kunst / Musik",
+    "shortLabel": "Deutsch/Kunst/Musik",
+    "description": "Präziser Text-/Werkbezug, Analyse von Gestaltungs-/Stilmitteln und funktionale Beispiele.",
+    "supportsLanguageRatio": false,
+    "criteria": [
+      {
+        "id": "kultur-werkbezug",
+        "category": "Fach-Add-on: Deutsch / Kunst / Musik",
+        "label": "Präziser Text- bzw. Werkbezug",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Bleibe enger am konkreten Werk bzw. Text und belege jede Aussage direkt am Gegenstand.",
+            "1": "Belege allgemeine Deutungsaussagen noch genauer durch Zeilen-, Takt- oder Bildbereichsangaben.",
+            "2": "Deine Interpretation bezog sich nachvollziehbar und korrekt auf konkrete Stellen des Textes oder Werks.",
+            "3": "Du hast jede Deutung unmittelbar an konkreten Textstellen bzw. Werkdetails festgemacht und präzise verortet."
+          },
+          "sie": {
+            "0": "Verankern Sie Deutungen konsequent am konkreten Text- oder Werkbefund.",
+            "1": "Belegen Sie allgemeine Interpretationsaussagen noch exakter durch Zeilen-, Takt- oder Bildverweise.",
+            "2": "Ihre Interpretation bezog sich nachvollziehbar und korrekt auf das Werk bzw. den Text.",
+            "3": "Sie haben jede Deutung präzise an konkreten Textstellen bzw. Werkdetails verankert."
+          }
+        },
+        "description": "Deutungen und Thesen werden unmittelbar am konkreten Text, Kunstwerk oder Musikstück mit genauen Stellen verankert."
+      },
+      {
+        "id": "kultur-gestaltungs-stilmittel",
+        "category": "Fach-Add-on: Deutsch / Kunst / Musik",
+        "label": "Analyse von Gestaltungs-/Stilmitteln & ihrer Wirkung",
+        "weight": 2,
+        "isCoreContent": false,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Vermeide bloßes Aufzählen von Stilmitteln; ordne jedem erkannten Mittel eine konkrete Funktion oder Wirkung zu.",
+            "1": "Erkläre nach dem Benennen eines Stil- oder Gestaltungsmittels immer ausdrücklich, welche Wirkung es beim Betrachter/Leser erzeugt.",
+            "2": "Du hast zentrale Gestaltungs- oder Stilmittel erkannt und ihre Wirkung nachvollziehbar beschrieben.",
+            "3": "Du hast formale Gestaltungs- bzw. Stilmittel treffsicher benannt und schlüssig mit ihrer Aussage und Wirkung verknüpft."
+          },
+          "sie": {
+            "0": "Verbinden Sie die Bestimmung von Gestaltungs- oder Stilmitteln stets mit einer Deutung ihrer Wirkung.",
+            "1": "Führen Sie bei benannten Mitteln noch konsequenter die daraus entstehende Funktion und Wirkung aus.",
+            "2": "Sie haben zentrale Gestaltungs- oder Stilmittel benannt und ihre Wirkung nachvollziehbar erläutert.",
+            "3": "Sie haben Gestaltungs- bzw. Stilmittel treffsicher bestimmt und überzeugend mit ihrer Wirkungsabsicht verknüpft."
+          }
+        },
+        "description": "Sprachliche, bildnerische oder musikalische Gestaltungsmittel werden bestimmt und in ihrer Wirkung gedeutet."
+      },
+      {
+        "id": "kultur-zitate-beispiele",
+        "category": "Fach-Add-on: Deutsch / Kunst / Musik",
+        "label": "Funktionale Einbindung von Zitaten, Bild- oder Hörbeispielen",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Bereite kurze, gezielte Zitat-, Bild- oder Hörbeispiele vor und erkläre genau, worauf wir dabei achten sollen.",
+            "1": "Kürze lange Zitate oder Hörbeispiele auf die wirklich entscheidende Passage und kommentiere sie direkt danach.",
+            "2": "Du hast ausgewählte Zitate oder Werkbeispiele sinnvoll und technisch reibungslos eingebunden.",
+            "3": "Deine kurzen Zitate, Bildausschnitte oder Hörbeispiele waren passgenau gewählt und direkt in die Deutung integriert."
+          },
+          "sie": {
+            "0": "Setzen Sie gezielte, kurze Werkbeispiele mit klarem Beobachtungsauftrag für das Publikum ein.",
+            "1": "Fokussieren Sie Zitate oder Hörbeispiele noch stärker auf den entscheidenden Ausschnitt und werten Sie ihn direkt aus.",
+            "2": "Sie haben ausgewählte Werkbeispiele oder Zitate sinnvoll und reibungslos integriert.",
+            "3": "Ihre Zitate, Bildausschnitte oder Hörbeispiele waren präzise ausgewählt und unmittelbar in die Analyse eingebunden."
+          }
+        },
+        "description": "Kurze Textzitate, Bildausschnitte oder Hörbeispiele sind passgenau ausgewählt und werden direkt ausgewertet."
+      }
+    ]
+  },
+  {
+    "id": "addon-ki",
+    "title": "KI-Transparenz & Reflexion",
+    "shortLabel": "KI-Transparenz",
+    "description": "Offenlegung eingesetzter KI-Hilfsmittel, Faktenprüfung und erkennbare Eigenleistung.",
+    "supportsLanguageRatio": false,
+    "criteria": [
+      {
+        "id": "ki-offenlegung",
+        "category": "Fach-Add-on: KI-Transparenz",
+        "label": "Offenlegung eingesetzter KI-Hilfsmittel",
+        "weight": 1,
+        "isCoreContent": false,
+        "sharedInGroup": true,
+        "feedback": {
+          "du": {
+            "0": "Dokumentiere verpflichtend, ob und für welche Arbeitsschritte KI-Systeme eingesetzt wurden.",
+            "1": "Gib im Quellen-/Methodenteil konkret an, welches Werkzeug wofür verwendet wurde (z. B. Gliederung, Bild, Formulierung).",
+            "2": "Du hast offen angegeben, an welchen Stellen und wofür KI-Hilfsmittel genutzt wurden.",
+            "3": "Du hast den Einsatz von KI-Werkzeugen transparent, vollständig und mit konkreten Verwendungszwecken dokumentiert."
+          },
+          "sie": {
+            "0": "Dokumentieren Sie transparent, ob und in welcher Funktion KI-Werkzeuge verwendet wurden.",
+            "1": "Benennen Sie im Methodenteil präzise, welches Werkzeug für welchen Arbeitsschritt eingesetzt wurde.",
+            "2": "Sie haben offen angegeben, an welchen Stellen und wofür KI-Hilfsmittel genutzt wurden.",
+            "3": "Sie haben den Einsatz von KI-Werkzeugen transparent, vollständig und nachvollziehbar nach Arbeitsschritten dokumentiert."
+          }
+        },
+        "description": "Eingesetzte KI-Werkzeuge (z. B. für Gliederung, Formulierung, Bilder) werden transparent mit ihrem Verwendungszweck benannt."
+      },
+      {
+        "id": "ki-faktenpruefung",
+        "category": "Fach-Add-on: KI-Transparenz",
+        "label": "Kritische Fakten- & Quellenprüfung von KI-Ausgaben",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Überprüfe jede durch KI entstandene Behauptung oder Quellenangabe zwingend anhand unabhängiger Fachquellen.",
+            "1": "Verlasse dich bei Zahlen, Zitaten und Literaturhinweisen nie ungeprüft auf KI-Antworten, sondern prüfe die Originalquelle.",
+            "2": "Du hast Informationen aus KI-Tools gegengeprüft und fachlich abgesichert.",
+            "3": "Du hast KI-generierte Inhalte kritisch anhand verlässlicher Primär- oder Fachquellen überprüft und Fehler sicher ausgeschlossen."
+          },
+          "sie": {
+            "0": "Verifizieren Sie jede aus KI-Systemen übernommene Information zwingend anhand seriöser Primärquellen.",
+            "1": "Kontrollieren Sie KI-Ausgaben bei Fakten, Zitaten und Quellenangaben stets noch strenger gegen Originalquellen.",
+            "2": "Sie haben KI-gestützte Hinweise gegengeprüft und fachlich abgesichert.",
+            "3": "Sie haben KI-Ausgaben kritisch anhand verlässlicher Fach- und Primärquellen verifiziert und Halluzinationen ausgeschlossen."
+          }
+        },
+        "description": "KI-generierte Fakten, Zitate und Quellenangaben wurden nachweislich anhand unabhängiger Fachquellen verifiziert."
+      },
+      {
+        "id": "ki-eigenleistung",
+        "category": "Fach-Add-on: KI-Transparenz",
+        "label": "Erkennbare gedankliche Eigenleistung",
+        "weight": 2,
+        "isCoreContent": true,
+        "sharedInGroup": false,
+        "feedback": {
+          "du": {
+            "0": "Erarbeite dir die Inhalte selbstständig so tief, dass du sie ohne vorformulierte KI-Texte frei erklären und verteidigen kannst.",
+            "1": "Löse dich sprachlich noch stärker von glatten Standardformulierungen und setze eigene Beispiele sowie persönliche Akzente.",
+            "2": "Es war deutlich erkennbar, dass du die Inhalte selbst durchdrungen und eigenständig aufbereitet hast.",
+            "3": "Deine eigene Denkleistung, Schwerpunktsetzung und souveräne Verknüpfung im freien Vortrag waren jederzeit unverwechselbar erkennbar."
+          },
+          "sie": {
+            "0": "Durchdringen Sie die Inhalte eigenständig so weit, dass eine freie, persönliche Argumentation ohne Textabhängigkeit gelingt.",
+            "1": "Lösen Sie sich sprachlich noch deutlicher von generischen Textmustern zugunsten eigener Belege und Akzente.",
+            "2": "Es wurde deutlich, dass Sie die Inhalte selbstständig durchdrungen und eigenverantwortlich aufbereitet haben.",
+            "3": "Ihre eigene Denkleistung, Schwerpunktsetzung und souveräne Durchdringung waren durchgehend unverwechselbar erkennbar."
+          }
+        },
+        "description": "Eigene Schwerpunktsetzung, durchdrungenes Fachwissen und freies Formulieren belegen die selbstständige Denkleistung."
+      }
+    ]
+  }
+]
