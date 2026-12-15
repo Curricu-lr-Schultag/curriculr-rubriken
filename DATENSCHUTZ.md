@@ -1,6 +1,6 @@
 # Datenschutz
 
-Curricu:lr betreibt keine Server. Curricu:lr Rubriken ist eine einzelne Datei, die in Ihrem Browser läuft.
+Curricu:lr betreibt keine Server. Curricu:lr Rubriken läuft in Ihrem Browser, als Website oder als heruntergeladene Datei.
 Verantwortlich für den Datenschutz ist die jeweilige Schule.
 
 ## Datenklasse
@@ -23,11 +23,23 @@ Dauer: bis Sie sie löschen.
 | **Feedback kopieren** | Der Text liegt in der Zwischenablage Ihres Geräts. |
 | Drucken oder als PDF sichern | Ausdruck oder Datei liegen bei Ihnen. |
 | **Vorlagen sichern (.json)** | Eine Datei mit Ihren Vorlagen. |
-| **Aktive Vorlage als Link teilen** | Die Vorlage steckt im Link. Bei einer heruntergeladenen Datei enthält er deren Speicherort und funktioniert nur auf Ihrem Gerät. |
+| **Aktive Vorlage als Link teilen** | Die Vorlage steckt im Link. Bei der Website kann er weitergegeben werden. Bei einer heruntergeladenen Datei enthält er deren Speicherort und funktioniert nur auf Ihrem Gerät. |
 | **Prompt kopieren** | Sie fügen den Text selbst in einen KI-Dienst ein. Geben Sie dort keine personenbezogenen Daten ein. |
 
 ## Verbindungen nach außen
-Keine. Kein Tracking, keine Analysedienste, keine externen Schriften.
+Kein Tracking, keine Analysedienste, keine externen Schriften.
+
+| Nutzung | Ziel | Übertragen wird |
+|---|---|---|
+| Heruntergeladene Datei | keine Verbindung | nichts |
+| Website (GitHub Pages) | GitHub, Inc., USA | IP-Adresse und Browserangaben beim Aufruf |
+
+Bewertungen und Vorlagen werden in keinem Fall übertragen.
+Wer die Verbindung zu GitHub vermeiden möchte, nutzt die heruntergeladene Datei oder einen Schulserver.
+
+## Gemeinsame Adresse
+Auf GitHub Pages teilen sich alle Seiten derselben Adresse den Browser-Speicher.
+Die Vorlagen liegen unter dem eigenen Schlüssel `curriculr-rubriken:templates`.
 
 ## Alles löschen
 Löschen Sie in Ihrem Browser die gespeicherten Websitedaten. Damit sind auch die eigenen Vorlagen entfernt.

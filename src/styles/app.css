@@ -169,6 +169,10 @@ textarea,
   background: var(--cl-surface);
 }
 
+.app-header__back {
+  text-decoration: none;
+}
+
 .app-header__actions .cl-button--quiet:hover {
   background: var(--cl-marine-100);
   border-color: var(--cl-marine-500);

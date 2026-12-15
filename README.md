@@ -19,7 +19,8 @@ Referate und Vorträge live bewerten und direkt danach eine Rückmeldung ausgebe
 Lehrkräfte, die am iPad oder Laptop während eines Vortrags bewerten.
 
 ## Installation
-Keine Installation nötig. Die Datei `curriculr-rubriken.html` aus dem neuesten
+Keine Installation nötig. Als Website öffnet die App über das Curricu:lr Federmäppchen.
+Alternativ die Datei `curriculr-rubriken.html` aus dem neuesten
 [Release](../../releases/latest) herunterladen und im Browser öffnen.
 
 ## Datenschutz

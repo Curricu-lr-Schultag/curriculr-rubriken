@@ -2,7 +2,7 @@
 
 Sie brauchen: die Datei `curriculr-rubriken.html` und einen Browser auf iPad oder Laptop.
 
-1. Datei im Browser öffnen.
+1. Im Federmäppchen die Kachel **Rubriken** wählen oder die heruntergeladene Datei öffnen.
 2. Unter **Vortragssituation / Vorlage** die passende Vorlage wählen.
 3. Bei Bedarf **Einstellungen ändern**: Skala, Anrede, Gruppe, Fach-Add-ons, Gewichtung.
 4. Während des Vortrags je Kriterium eine Stufe antippen. Die Stoppuhr startet beim ersten Tipp.

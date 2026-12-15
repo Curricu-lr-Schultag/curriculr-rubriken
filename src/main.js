@@ -420,7 +420,7 @@ function renderDialogsHtml() {
     ? `<div class="modal-backdrop cl-no-print" data-backdrop-close="reset">
         <dialog class="cl-dialog" open aria-labelledby="reset-dialog-title">
           <h2 id="reset-dialog-title" class="cl-dialog__title">Nächsten Vortrag starten?</h2>
-          <p style="margin:0 0 var(--cl-space-3);">Alle aktuellen Bewertungen, gemessenen Redezeiten, das Referatsthema und Live-Stichworte werden vollständig gelöscht. Deine Vorlagen bleiben erhalten.</p>
+          <p style="margin:0 0 var(--cl-space-3);">Alle aktuellen Bewertungen, gemessenen Redezeiten, das Referatsthema und Live-Stichworte werden vollständig gelöscht. Die Vorlagen bleiben erhalten.</p>
           <label class="checkbox-pill">
             <input type="checkbox" data-action="toggle-reset-keep-context" ${state.resetKeepCourseContext ? 'checked' : ''} />
             <span>Unterrichtsfach &amp; Klasse für den nächsten Vortrag behalten</span>
@@ -481,7 +481,8 @@ function renderDialogsHtml() {
             </div>
             <div class="help-card" id="help-privacy">
               <h3>5. Datenschutz einfach erklärt</h3>
-              <p>Es gibt bewusst kein Feld für Schülernamen. Alle Bewertungen, Zeiten und Stichworte existieren nur, solange das Fenster geöffnet ist – beim Schließen oder über „Nächster Vortrag“ verschwinden sie spurlos. Dauerhaft lokal bleiben nur eigene, anonyme Kriterien-Vorlagen.</p>
+              <p>Es gibt bewusst kein Feld für Schülernamen. Alle Bewertungen, Zeiten und Stichworte existieren nur, solange das Fenster geöffnet ist – beim Schließen oder über „Nächster Vortrag“ verschwinden sie spurlos. Dauerhaft lokal bleiben nur eigene, anonyme Kriterien-Vorlagen. Beim Aufruf als Website erhält der Anbieter (GitHub Pages) wie jeder Webserver Ihre IP-Adresse.</p>
+              <p><strong>Datenschutz und Entwicklung mit KI:</strong> Das Tool wurde mit KI-Unterstützung (Claude Code) entwickelt. Beim Benutzen werden keine Daten an KI-Dienste übertragen. Verantwortlich für den Datenschutz ist die Schule.</p>
             </div>
           </div>
 
@@ -522,6 +523,10 @@ function render() {
           </div>
 
           <div class="app-header__actions">
+            ${location.protocol.startsWith('http') ? `<a class="cl-button cl-button--quiet btn-touch app-header__back" href="../curriculr-federmaeppchen/" aria-label="Zurück zur Übersicht" title="Zurück zur Übersicht">
+              ${icon('layoutGrid', 18)}
+              <span class="btn-label-desktop">Übersicht</span>
+            </a>` : ''}
             <span class="privacy-badge" title="Bewertungen, Redezeiten und Stichworte werden nur für diesen Vortrag im offenen Fenster gehalten und beim Schließen spurlos gelöscht.">
               ${icon('shieldCheck', 15)}
               <span>DSGVO · Keine Schülerdaten gespeichert</span>
@@ -1132,7 +1137,7 @@ function handleClick(event) {
           showToast('Vorlagen-Link erzeugt.');
         })
         .catch(() => {
-          showToast('Link-Kompression wird in diesem Browser nicht unterstützt. Nutze alternativ den JSON-Export.', 'warning');
+          showToast('Link-Kompression wird in diesem Browser nicht unterstützt. Bitte nutzen Sie den JSON-Export.', 'warning');
         });
       break;
     }

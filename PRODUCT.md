@@ -25,7 +25,5 @@ Ein Namensfeld oder das Speichern von Bewertungen würde die Klasse erhöhen: vo
 |---|---|---|
 | TypeScript, Typprüfung, `@/`-Alias, Prettier | nicht vorhanden | Kleines JavaScript-Projekt; Umstellung wäre ein Umbau |
 | Dateien über 500 Zeilen teilen | `main.js`, `render-live.js` sind größer | offen |
-| Content Security Policy | fehlt | offen; die Ein-Datei-Ausgabe braucht dafür Skript-Hashes |
-| Info-Abschnitt „Datenschutz und Entwicklung mit KI“ | fehlt | offen |
 | Doku-Link und Einführungstour in der App | fehlen | offen |
 | Oberflächentests mit Testing Library und axe | fehlen | offen |

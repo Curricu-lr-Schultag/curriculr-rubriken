@@ -140,7 +140,7 @@ export function renderEditorView(state) {
         ${icon('shieldCheck', 20)}
         <div>
           <strong>Datenschutz &amp; Praxis-Tipp (iPadOS Safari):</strong>
-          Es werden zu keinem Zeitpunkt Schülerdaten gespeichert. Wegen Apples 7-Tage-Regel löscht Safari den lokalen Browser-Speicher nach 7 Tagen ohne Besuch. Füge diese Seite auf dem iPad bei HTTPS-Hosting am besten über <em>Teilen → Zum Home-Bildschirm</em> hinzu oder sichere eigene Vorlagen regelmäßig über <em>Vorlagen sichern (.json)</em>.
+          Es werden zu keinem Zeitpunkt Schülerdaten gespeichert. Wegen Apples 7-Tage-Regel löscht Safari den lokalen Browser-Speicher nach 7 Tagen ohne Besuch. Fügen Sie diese Seite auf dem iPad bei HTTPS-Hosting am besten über <em>Teilen → Zum Home-Bildschirm</em> hinzu oder sichern Sie eigene Vorlagen regelmäßig über <em>Vorlagen sichern (.json)</em>.
         </div>
       </div>
     </section>
@@ -153,7 +153,7 @@ export function renderEditorView(state) {
             <span>Eigene Vorlage einfach mit KI erstellen (z. B. ChatGPT, fobizz KI)</span>
           </h2>
           <p class="cl-field__hint" style="margin:var(--cl-space-1) 0 0;">
-            <strong>Was ist eine <code>.json</code>-Vorlagendatei?</strong> Das ist einfach eine kleine Textdatei, die nur deine Kriterien und Rückmeldesätze enthält (keinerlei Schülerdaten). Du musst sie nicht selbst schreiben – lass sie dir in zwei Schritten von einer KI erzeugen:
+            <strong>Was ist eine <code>.json</code>-Vorlagendatei?</strong> Das ist einfach eine kleine Textdatei, die nur Ihre Kriterien und Rückmeldesätze enthält (keinerlei Schülerdaten). Sie müssen sie nicht selbst schreiben – eine KI erzeugt sie in zwei Schritten:
           </p>
         </div>
       </div>
@@ -180,7 +180,7 @@ export function renderEditorView(state) {
               class="cl-textarea"
               style="min-height:170px;"
               data-action="ki-paste-input"
-              placeholder="Füge hier die komplette Antwort der KI ein (auch mit Begleittext oder Code-Rahmen) …"
+              placeholder="Komplette Antwort der KI hier einfügen (auch mit Begleittext oder Code-Rahmen) …"
             >${escapeHtml(kiPasteText || '')}</textarea>
           </div>
           <div class="toolbar-actions" style="justify-content:flex-end;">

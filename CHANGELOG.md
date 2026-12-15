@@ -4,6 +4,16 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen 
 
 ## [Unreleased]
 
+### Neu
+- Die App läuft als Website; dort führt der Knopf **Übersicht** zum Federmäppchen zurück.
+- Die Hilfe enthält den Abschnitt „Datenschutz und Entwicklung mit KI“.
+
+### Geändert
+- Hinweistexte sprechen Lehrkräfte durchgehend mit „Sie“ an.
+
+### Sicherheit
+- Die fertige Datei erlaubt nur noch ihr eigenes Skript und keine Verbindungen nach außen.
+
 ## [1.0.0] – 2026-12-14
 
 ### Neu

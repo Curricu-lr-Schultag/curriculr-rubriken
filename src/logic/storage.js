@@ -251,7 +251,7 @@ export function importTemplatesJson(rawString) {
     return {
       ok: false,
       templates: [],
-      errors: ['Der eingefügte Text oder die Datei enthält keine gültige Vorlage. Bitte prüfe, ob der gesamte Block vollständig kopiert wurde.']
+      errors: ['Der eingefügte Text oder die Datei enthält keine gültige Vorlage. Bitte prüfen Sie, ob der gesamte Block vollständig kopiert wurde.']
     };
   }
 
