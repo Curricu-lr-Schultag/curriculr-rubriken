@@ -27,3 +27,4 @@ Ein Namensfeld oder das Speichern von Bewertungen würde die Klasse erhöhen: vo
 | Dateien über 500 Zeilen teilen | `main.js`, `render-live.js` sind größer | offen |
 | Doku-Link und Einführungstour in der App | fehlen | offen |
 | Oberflächentests mit Testing Library und axe | fehlen | offen |
+| Nach `main` nur per Pull Request | einmal übergangen | Die erste Fassung wurde direkt als `main` veröffentlicht, um keine persönlichen Kontodaten zu zeigen. Spätere Änderungen laufen über Pull Requests. |
