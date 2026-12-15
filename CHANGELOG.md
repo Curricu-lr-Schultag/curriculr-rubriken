@@ -9,6 +9,7 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen 
 - Die Hilfe enthält den Abschnitt „Datenschutz und Entwicklung mit KI“.
 
 ### Geändert
+- Eigene Vorlagen aus der heruntergeladenen Datei erscheinen nicht automatisch auf der Website. Zum Umziehen dort **Vorlagen sichern (.json)** wählen und die Datei auf der Website importieren.
 - Hinweistexte sprechen Lehrkräfte durchgehend mit „Sie“ an.
 
 ### Sicherheit

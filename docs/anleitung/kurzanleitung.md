@@ -15,6 +15,9 @@ Sie brauchen: die Datei `curriculr-rubriken.html` und einen Browser auf iPad ode
 - Stellen Sie die Gewichtung vor dem Austeilen ein. Dauerhaft behalten: **Als eigene Vorlage speichern**.
 - Tragen Sie keine Namen in die Stichworte ein.
 
+## Umzug von der Datei auf die Website
+Eigene Vorlagen ziehen nicht automatisch um. In der Datei **Vorlagen sichern (.json)** wählen. Die Sicherung dann auf der Website importieren.
+
 ## So prüfen Sie, ob es funktioniert
 Nach dem ersten Tipp läuft die Stoppuhr, und unter **Feedback & Druck** steht ein Text.
 
