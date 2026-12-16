@@ -4,6 +4,11 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen 
 
 ## [Unreleased]
 
+## [1.1.0] – 2026-12-16
+
+### Aktualisiert
+- Einheitliche Kopfzeile mit Übersicht, Hell-/Dunkelumschaltung und Hilfe.
+
 ### Neu
 - Die App läuft als Website; dort führt der Knopf **Übersicht** zum Federmäppchen zurück.
 - Die Hilfe enthält den Abschnitt „Datenschutz und Entwicklung mit KI“.

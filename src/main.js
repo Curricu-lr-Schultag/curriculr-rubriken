@@ -523,25 +523,25 @@ function render() {
           </div>
 
           <div class="app-header__actions">
-            ${location.protocol.startsWith('http') ? `<a class="cl-button cl-button--quiet btn-touch app-header__back" href="../curriculr-federmaeppchen/" aria-label="Zurück zur Übersicht" title="Zurück zur Übersicht">
-              ${icon('layoutGrid', 18)}
-              <span class="btn-label-desktop">Übersicht</span>
-            </a>` : ''}
             <span class="privacy-badge" title="Bewertungen, Redezeiten und Stichworte werden nur für diesen Vortrag im offenen Fenster gehalten und beim Schließen spurlos gelöscht.">
               ${icon('shieldCheck', 15)}
               <span>DSGVO · Keine Schülerdaten gespeichert</span>
             </span>
-            <button type="button" class="cl-button cl-button--quiet btn-touch" data-action="open-help-dialog" aria-label="Hilfe und Anleitung öffnen" title="Hilfe &amp; Kurzanleitung">
-              ${icon('helpCircle', 18)}
-              <span class="btn-label-desktop">Hilfe</span>
+            <button type="button" class="cl-button cl-button--secondary btn-touch" data-action="open-reset-dialog">
+              ${icon('rotateCcw', 18)}
+              <span>Nächster Vortrag</span>
             </button>
+            ${location.protocol.startsWith('http') ? `<a class="cl-button cl-button--quiet btn-touch app-header__back" href="../curriculr-federmaeppchen/" aria-label="Zurück zur Übersicht" title="Zurück zur Übersicht">
+              ${icon('layoutGrid', 18)}
+              <span class="btn-label-desktop">Übersicht</span>
+            </a>` : ''}
             <button type="button" class="cl-button cl-button--quiet btn-touch" data-action="toggle-theme" aria-label="Farbschema wechseln (${isDark ? 'Hell' : 'Dunkel'})" title="Hell / Dunkel umschalten">
               ${icon(isDark ? 'sun' : 'moon', 18)}
               <span class="btn-label-desktop">${isDark ? 'Hell' : 'Dunkel'}</span>
             </button>
-            <button type="button" class="cl-button cl-button--secondary btn-touch" data-action="open-reset-dialog">
-              ${icon('rotateCcw', 18)}
-              <span>Nächster Vortrag</span>
+            <button type="button" class="cl-button cl-button--quiet btn-touch" data-action="open-help-dialog" aria-label="Hilfe und Anleitung öffnen" title="Hilfe &amp; Kurzanleitung">
+              ${icon('helpCircle', 18)}
+              <span class="btn-label-desktop">Hilfe</span>
             </button>
           </div>
         </div>
